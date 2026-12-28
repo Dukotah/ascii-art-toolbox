@@ -53,7 +53,7 @@ def test_piece(p):
 def test_every_subject_is_found_by_its_own_name():
     for p in PIECES:
         assert art.find(p["subject"])[0]["subject"] == p["subject"], p["subject"]
-        assert art.find(p["subject"] + ("es" if p["subject"][-1] in "sxh" else "s"))[0]["subject"] == p["subject"]
+        assert art.find(p["subject"] + ("es" if p["subject"].endswith(("s", "x", "sh", "ch")) else "s"))[0]["subject"] == p["subject"]
 
 
 def test_find_does_not_guess():
