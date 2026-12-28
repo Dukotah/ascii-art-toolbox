@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASCII text banner generator: big letters from words</title><meta name="description" content="Turn a name into big ASCII letters for a README, script or CLI. Seven styles, fitted to a width, plain ASCII or blocks."><link rel="canonical" href="https://labs.copperbaytech.com/ascii-art-toolbox/text-banner/"><meta property="og:title" content="ASCII text banner generator: big letters from words"><meta property="og:description" content="Turn a name into big ASCII letters for a README, script or CLI. Seven styles, fitted to a width, plain ASCII or blocks."><meta property="og:image" content="https://labs.copperbaytech.com/ascii-art-toolbox/social.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "ASCII text banner generator: big letters from words", "description": "Turn a name into big ASCII letters for a README, script or CLI. Seven styles, fitted to a width, plain ASCII or blocks.", "url": "https://labs.copperbaytech.com/ascii-art-toolbox/text-banner/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "isPartOf": {"@type": "WebSite", "name": "ASCII Art Toolbox", "url": "https://labs.copperbaytech.com/ascii-art-toolbox/"}}</script><link rel="stylesheet" href="../site.css"></head><body><header><a href="../">ASCII Art Toolbox</a><a href="../readme/">README banners</a><a href="../terminal/">Terminal apps</a><a href="../text-tools/">Text tools</a><a href="../broken/">Fix broken art</a><a href="../ai-agents/">For AI agents</a><a href="https://github.com/Dukotah/ascii-art-toolbox">GitHub</a></header><main><h1>Big ASCII letters from your text</h1>
+<pre><code>python3 ascii.py banner &quot;My Tool&quot;
+python3 ascii.py banner &quot;My Tool&quot; --all
+python3 ascii.py banner &quot;My Tool&quot; --style hash --width 60</code></pre>
+<p><code>--all</code> shows every style. <code>--width</code> picks a narrower style when the name would not fit.</p>
+<ul><li><b>In a README:</b> put it in a code block. For something that follows light and dark mode, make a <a href="../readme/">picture banner</a> instead.</li><li><b>In a script or CLI:</b> <code>ascii.py banner &quot;My Tool&quot; &gt; title.txt</code>, then <code>ascii.py wrap title.txt --lang bash</code>. See <a href="../terminal/">splash screens</a>.</li><li><b>On old Windows consoles, in email or in source that must stay ASCII:</b> use the styles <code>hash</code> or <code>small</code>.</li></ul>
+<p>Want hundreds of lettering styles? <a href="http://www.figlet.org">FIGlet</a> and pyfiglet have them. This tool has a few that always line up and need nothing installed but Python.</p>
+<h2>The styles</h2><h3>shadow</h3><p class='soft'>solid letters with a drawn edge; the classic look for a CLI title</p><div class="piece"><div class="bar"><button data-copy="b-shadow">Copy</button><span></span></div><pre class="art" id="b-shadow">██╗     ██╗██╗     ██╗       ██████████╗  ██████╗    ██████╗  ██╗
+████╗ ████║╚═██╗ ██╔═╝       ╚═══██╔═══╝██╔═════██╗██╔═════██╗██║
+██╔═██╔═██║  ╚═██╔═╝             ██║    ██║     ██║██║     ██║██║
+██║ ╚═╝ ██║    ██║               ██║    ██║     ██║██║     ██║██║
+██║     ██║    ██║               ██║    ╚═██████╔═╝╚═██████╔═╝██████████╗
+╚═╝     ╚═╝    ╚═╝               ╚═╝      ╚═════╝    ╚═════╝  ╚═════════╝</pre></div><h3>block</h3><p class='soft'>plain solid blocks</p><div class="piece"><div class="bar"><button data-copy="b-block">Copy</button><span></span></div><pre class="art" id="b-block">██      ██  ██      ██          ██████████    ██████      ██████    ██
+████  ████    ██  ██                ██      ██      ██  ██      ██  ██
+██  ██  ██      ██                  ██      ██      ██  ██      ██  ██
+██      ██      ██                  ██      ██      ██  ██      ██  ██
+██      ██      ██                  ██        ██████      ██████    ██████████</pre></div><h3>shade</h3><p class='soft'>blocks with a soft dotted shadow</p><div class="piece"><div class="bar"><button data-copy="b-shade">Copy</button><span></span></div><pre class="art" id="b-shade">██      ██  ██      ██          ██████████    ██████      ██████    ██
+████  ████░░ ░██  ██ ░░░         ░░░██░░░░░░██ ░░░░░██  ██ ░░░░░██  ██░░
+██░░██ ░██░░   ░██ ░░░              ██░░    ██░░    ██░░██░░    ██░░██░░
+██░░ ░░░██░░    ██░░                ██░░    ██░░    ██░░██░░    ██░░██░░
+██░░    ██░░    ██░░                ██░░     ░██████ ░░░ ░██████ ░░░██████████
+ ░░░     ░░░     ░░░                 ░░░       ░░░░░░░     ░░░░░░░   ░░░░░░░░░░░</pre></div><h3>half</h3><p class='soft'>half the size, three lines tall; long names fit</p><div class="piece"><div class="bar"><button data-copy="b-half">Copy</button><span></span></div><pre class="art" id="b-half">█▄ ▄█ ▀▄ ▄▀     ▀▀█▀▀ ▄▀▀▀▄ ▄▀▀▀▄ █
+█ ▀ █   █         █   █   █ █   █ █
+▀   ▀   ▀         ▀    ▀▀▀   ▀▀▀  ▀▀▀▀▀</pre></div><h3>dots</h3><p class='soft'>upper and lower case drawn in braille dots; fine and small</p><div class="piece"><div class="bar"><button data-copy="b-dots">Copy</button><span></span></div><pre class="art" id="b-dots">⣿⣤⠀⣤⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠛⣿⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀
+⣿⠀⣿⠀⣿⠀⣿⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⣤⠛⠛⠛⣤⠀⣤⠛⠛⠛⣤⠀⣿⠀
+⣿⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⣿⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿⠀⣿⠀
+⠛⠀⠀⠀⠛⠀⠀⠛⠛⠛⣿⠀⠀⠀⠀⠀⠀⠀⠛⠀⠀⠀⠀⠛⠛⠛⠀⠀⠀⠛⠛⠛⠀⠀⠀⠛
+⠀⠀⠀⠀⠀⠀⠀⠛⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</pre></div><h3>hash</h3><p class='soft'>pure ASCII, safe absolutely everywhere</p><div class="piece"><div class="bar"><button data-copy="b-hash">Copy</button><span></span></div><pre class="art" id="b-hash">##      ##  ##      ##          ##########    ######      ######    ##
+####  ####    ##  ##                ##      ##      ##  ##      ##  ##
+##  ##  ##      ##                  ##      ##      ##  ##      ##  ##
+##      ##      ##                  ##      ##      ##  ##      ##  ##
+##      ##      ##                  ##        ######      ######    ##########</pre></div><h3>small</h3><p class='soft'>pure ASCII and narrow</p><div class="piece"><div class="bar"><button data-copy="b-small">Copy</button><span></span></div><pre class="art" id="b-small">#   # #   #     #####  ###   ###  #
+## ##  # #        #   #   # #   # #
+# # #   #         #   #   # #   # #
+#   #   #         #   #   # #   # #
+#   #   #         #    ###   ###  #####</pre></div></main><footer>Art: CC0, drawn from public-domain pictures. Code: MIT. No tracking. <a href="../llms.txt">llms.txt</a></footer><script src="../site.js"></script></body></html>

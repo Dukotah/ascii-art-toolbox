@@ -1,5 +1,5 @@
 {
   "name": "ascii-art",
-  "version": "0.1.0",
-  "description": "Finished ASCII art, big text banners, README banners and text layout tools for AI agents. Offline, no packages."
+  "version": "0.1.1",
+  "description": "ASCII art library, README banner generator and text diagram tools for AI agents: finished art to copy, big text banners, GitHub README headers, image to ASCII, CLI splash screens, boxes, tables, flow diagrams and spinners. Offline, no packages."
 }

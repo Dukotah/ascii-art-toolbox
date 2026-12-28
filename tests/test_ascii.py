@@ -284,3 +284,12 @@ def test_readme_counts_are_true():
     text = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"{len(PIECES)} finished pieces of {len({p['subject'] for p in PIECES})} subjects" in text
     assert f"{sum(p['plain'] for p in PIECES)} pictures also come" in text
+
+
+def test_readme_lists_every_subject():
+    sys.path.insert(0, str(ROOT / "tools"))
+    import site_pages
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert site_pages.readme_subjects(text) == text and f"]({site_pages.URL}art/{PIECES[0]['subject']}/)" in text
+    for link in set(re.findall(re.escape(site_pages.URL) + r"([^)\s]*)", text)):
+        assert (ROOT / "docs" / link).exists(), link

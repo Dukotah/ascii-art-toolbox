@@ -21,7 +21,7 @@ import unicodedata
 from html import escape
 from pathlib import Path
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 ART = Path(__file__).resolve().parent.parent / "art"
 BLANK = "\u2800"          # the empty braille cell: as wide as the drawn ones in every font
 

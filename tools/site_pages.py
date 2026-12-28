@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "skills/ascii-art/scripts"))
 import ascii as art  # noqa: E402
 
-URL = "https://dukotah.github.io/ascii-art-toolbox/"
+URL = "https://labs.copperbaytech.com/ascii-art-toolbox/"  # where github.io forwards to; search engines need the final address
 RAW = "https://raw.githubusercontent.com/Dukotah/ascii-art-toolbox/main/skills/ascii-art/"
 REPO = "https://github.com/Dukotah/ascii-art-toolbox"
 CSS = """
@@ -42,14 +42,29 @@ const q=document.querySelector('#q');q&&q.addEventListener('input',()=>{const v=
 document.head.append(Object.assign(document.createElement('style'),{textContent:'[hidden]{display:none!important}'}))"""
 
 
+# page, title, words for the heading, one line, tags to collect
+SETS = [
+    ("space", "Space ASCII art: rocket, moon, Earth, Saturn, astronaut", "Space ASCII art", "Rockets, planets and astronauts in text, from NASA pictures. Good for launch and deploy messages.", {"space"}),
+    ("animals", "Animal ASCII art to copy and paste", "Animal ASCII art", "Cats, dogs, wolves, owls, elephants and more, from old engravings and paintings.", {"animal"}),
+    ("sea", "Sea ASCII art: ship, whale, crab, turtle, fish", "Sea ASCII art", "Ships and sea animals in text.", {"sea"}),
+    ("fantasy", "Dragon, unicorn and fantasy ASCII art", "Fantasy and myth ASCII art", "Dragon, phoenix, unicorn, griffin and other creatures of myth.", {"myth"}),
+    ("halloween", "Halloween ASCII art: skull, skeleton, bat", "Halloween ASCII art", "Skulls, bones and night animals. Also good for error and failure messages.", {"halloween"}),
+    ("plants", "Flower and plant ASCII art", "Flower and plant ASCII art", "Rose, tulip, tree, cactus and mushrooms in text.", {"plant"}),
+]
+# what developers ask for by the name of a tool. These are pictures of the animal, not the logos.
+TOOLS = [("Python", "snake"), ("Rust", "crab"), ("Linux", "penguin"), ("Docker", "whale"), ("PostgreSQL", "elephant"), ("Ollama and Llama", "llama"), ("Firefox", "fox"), ("GNU", "bison"), ("Perl and OCaml", "camel"), ("Rubber duck debugging", "duck")]
+
+
 def page(path, title, about, body, up):
     canon = URL + path
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": about, "url": canon, "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+                     "isPartOf": {"@type": "WebSite", "name": "ASCII Art Toolbox", "url": URL}}).replace("<", "\\u003c")
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{e(title)}</title><meta name="description" content="{e(about, quote=True)}"><link rel="canonical" href="{canon}">'
             f'<meta property="og:title" content="{e(title, quote=True)}"><meta property="og:description" content="{e(about, quote=True)}">'
             f'<meta property="og:image" content="{URL}social.png"><meta name="twitter:card" content="summary_large_image">'
-            f'<link rel="stylesheet" href="{up}site.css"></head><body><header><a href="{up}">ASCII Art Toolbox</a><a href="{up}readme/">README banners</a>'
-            f'<a href="{up}terminal/">Terminal apps</a><a href="{up}text-tools/">Text tools</a><a href="{up}broken/">Fix broken art</a><a href="{REPO}">GitHub</a></header>'
+            f'<script type="application/ld+json">{ld}</script><link rel="stylesheet" href="{up}site.css"></head><body><header><a href="{up}">ASCII Art Toolbox</a><a href="{up}readme/">README banners</a>'
+            f'<a href="{up}terminal/">Terminal apps</a><a href="{up}text-tools/">Text tools</a><a href="{up}broken/">Fix broken art</a><a href="{up}ai-agents/">For AI agents</a><a href="{REPO}">GitHub</a></header>'
             f'<main>{body}</main><footer>Art: CC0, drawn from public-domain pictures. Code: MIT. No tracking. <a href="{up}llms.txt">llms.txt</a></footer>'
             f'<script src="{up}site.js"></script></body></html>\n')
 
@@ -105,6 +120,12 @@ def block(id, lines, note=""):
             f'<pre class="art" id="{id}">{e(chr(10).join(lines))}</pre></div>')
 
 
+def readme_subjects(text):
+    """The list of subjects in the README, kept in step with the library."""
+    links = ", ".join(f"[{s}]({URL}art/{s.replace(' ', '-')}/)" for s in sorted({p["subject"] for p in art.library()}))
+    return re.sub(r"(<!-- subjects -->\n).*?(\n<!-- end -->)", lambda m: m[1] + links + m[2], text, flags=re.S)
+
+
 def build(out):
     pieces, subjects = art.library(), {}
     for p in pieces:
@@ -125,9 +146,14 @@ def build(out):
         for p in order:
             kind = "braille dots" if p["style"] == "dots" else "plain ASCII characters"
             body.append(block(p["id"], art.load(p), f'{p["width"]} × {p["height"]}, {kind} · <a href="{RAW}art/{p["file"]}">raw text</a>'))
+        best = min(dots, key=lambda p: abs(p["width"] - 48))
+        body.append(f'<h2>Get it from a script or an AI agent</h2><pre><code>curl -s {RAW}art/{best["file"]}</code></pre><p>Plain UTF-8 text, {best["width"]} characters wide. Keep it in a code block and do not trim the lines. <a href="../../ai-agents/">Install the skill</a> to have an agent do this for you.</p>')
+        mine = set(ps[0]["tags"])
+        near = sorted((o for o in subjects if o != s), key=lambda o: (-len(mine & set(subjects[o][0]["tags"])), o))[:6]
         body.append(f'<h2>As a README banner</h2><pre><code>python3 ascii.py svg "Your Project" --art {e(json.dumps(s) if " " in s else s)} --out assets/banner</code></pre>'
                     f'<p>Writes a dark and a light picture. <a href="../../readme/">How it works</a>.</p><h2>Where it comes from</h2>'
-                    + "".join(f'<p class="soft">Made from {e(c)} <a href="{e(n, quote=True)}">Source</a></p>' for c, n in dict.fromkeys((p["credit"], p["note"]) for p in ps)))
+                    + "".join(f'<p class="soft">Made from {e(c)} <a href="{e(n, quote=True)}">Source</a></p>' for c, n in dict.fromkeys((p["credit"], p["note"]) for p in ps))
+                    + "<h2>More like this</h2><p>" + ", ".join(f'<a href="../{o.replace(" ", "-")}/">{e(o)}</a>' for o in near) + "</p>")
         W(f"art/{slug}/index.html", page(f"art/{slug}/", f"{name} ASCII art: copy and paste, {len(ps)} sizes",
                                           f"{name} ASCII art to copy and paste, {', '.join(str(p['width']) for p in dots)} characters wide. Free (CC0). Also as a GitHub README banner.", "\n".join(body), "../../"))
         urls.append(f"art/{slug}/")
@@ -146,10 +172,13 @@ def build(out):
         shots += f'<p><img src="demo-{i}-dark.svg" width="1200" height="360" alt="Example banner: {n}, {t}"></p>'
     install = ("<h2>For your AI agent</h2><p>One skill, no packages, works offline. After that, just ask: “make a banner for my repo”, “ASCII art of a wolf”, “a splash screen for my CLI”.</p>"
                "<pre><code>npx skills add Dukotah/ascii-art-toolbox\n\n# Claude Code\n/plugin marketplace add Dukotah/ascii-art-toolbox\n/plugin install ascii-art@ascii-art-toolbox</code></pre>")
-    W("index.html", page("", f"ASCII art toolbox: {len(subjects)} subjects, README banners and text tools",
+    more = ("<h2>By theme</h2><p>" + " · ".join(f'<a href="{x[0]}/">{x[2].replace(" ASCII art", "")}</a>' for x in SETS)
+            + ' · <a href="mascots/">Python, Rust, Linux, Docker</a></p><h2>How to</h2><p><a href="readme/">Banner for a GitHub README</a> · <a href="text-banner/">Big text letters</a> · '
+            '<a href="image-to-ascii/">Image to ASCII</a> · <a href="terminal/">Splash screens and spinners</a> · <a href="text-tools/">Boxes and diagrams</a> · <a href="ai-agents/">AI agents</a></p>')
+    W("index.html", page("", "ASCII art library and README banner generator, for people and AI agents",
         f"Copy and paste ASCII art of {len(subjects)} subjects, big text banners, GitHub README banners, boxes, tables, diagrams and spinners. Free, offline, made for people and AI agents.",
-        f"<h1>ASCII art worth pasting</h1><p>{len(subjects)} subjects drawn from old engravings, paintings and space photographs. Banners for your README. Boxes, tables and arrows that line up. Free for any use, for people and for their AI agents.</p>"
-        f"{shots}{install}<h2>The library</h2><input id=\"q\" type=\"search\" placeholder=\"Search {len(subjects)} subjects\" aria-label=\"Search subjects\"><div class=\"grid\">{''.join(cards)}</div>", ""))
+        f"<h1>ASCII art to copy, paste or give your AI agent</h1><p>{len(subjects)} subjects drawn from old engravings, paintings and space photographs. Banners for your README. Boxes, tables and arrows that line up. Free for any use, for people and for their AI agents.</p>"
+        f"{shots}{install}{more}<h2>The library</h2><input id=\"q\" type=\"search\" placeholder=\"Search {len(subjects)} subjects\" aria-label=\"Search subjects\"><div class=\"grid\">{''.join(cards)}</div>", ""))
     link = lambda t: t.replace("](references/", "](../")
     guide = lambda n: link((ROOT / f"skills/ascii-art/references/{n}.md").read_text(encoding="utf-8"))
     readme = md(guide("readme"), "../")
@@ -173,6 +202,23 @@ def build(out):
     W("broken/index.html", page("broken/", "Why does my ASCII art look broken? Causes and cures",
         "ASCII art slanted, shifted or full of squares? The usual causes in GitHub, Discord, Slack, terminals and Windows, and how to fix each.", md(guide("broken"), "../"), "../"))
     urls += ["readme/", "terminal/", "text-tools/", "broken/"]
+    grid = lambda names: '<div class="grid">' + "".join(c.replace('href="art/', 'href="../art/') for s, c in zip(sorted(subjects), cards) if s in names) + "</div>"
+    for slug, title, head, line, tags in SETS:
+        names = [s for s in sorted(subjects) if tags & set(subjects[s][0]["tags"])]
+        W(f"{slug}/index.html", page(f"{slug}/", title, f"{line} {len(names)} subjects in several sizes, free to copy (CC0).",
+                                     f"<h1>{head}</h1><p>{line} {len(names)} subjects, each in several sizes. Free for any use (CC0).</p>" + grid(names), "../"))
+        urls.append(f"{slug}/")
+    rows = "".join(f'<h2>{t}: {a}</h2>' + block(f"m{i}", art.load(art.choose(a, 50, "dots")), f'<a href="../art/{a}/">all sizes</a>') for i, (t, a) in enumerate(TOOLS))
+    W("mascots/index.html", page("mascots/", "ASCII art for Python, Rust, Linux, Docker and other projects",
+        "Animal ASCII art that fits developer tools: a snake for Python, a crab for Rust, a penguin for Linux, a whale for Docker, an elephant for PostgreSQL.",
+        "<h1>ASCII art for developer projects</h1><p>The animals people connect with well-known tools, for a README or a startup screen. They are drawn from old prints. They are not the official logos.</p>" + rows, "../"))
+    urls.append("mascots/")
+    for n, title, about in (("ai-agents", "ASCII art skill for Claude Code, Codex, Cursor, Gemini and other AI agents", "How to give an AI agent good ASCII art: an agent skill, a Claude Code plugin, an MCP server, or plain files to fetch."),
+                            ("image-to-ascii", "Image to ASCII art: turn a picture or logo into text or braille dots", "Convert a PNG, JPG or logo into ASCII letters or braille dots from the command line, and what makes a picture work."),
+                            ("text-banner", "ASCII text banner generator: big letters from words", "Turn a name into big ASCII letters for a README, script or CLI. Seven styles, fitted to a width, plain ASCII or blocks.")):
+        text = md((ROOT / f"tools/pages/{n}.md").read_text(encoding="utf-8"), "../")
+        W(f"{n}/index.html", page(f"{n}/", title, about, text + (banners if n == "text-banner" else ""), "../"))
+        urls.append(f"{n}/")
     W("index.json", (art.ART / "index.json").read_text(encoding="utf-8"))
     names = ", ".join(f"[{s}]({URL}art/{s.replace(' ', '-')}/)" for s in sorted(subjects))
     W("llms.txt", f"""# ASCII Art Toolbox
@@ -189,6 +235,13 @@ Useful when someone wants ASCII art of something, a banner for a GitHub README, 
 - [Terminal apps]({URL}terminal/): splash screens, spinners, Windows
 - [Text tools]({URL}text-tools/): boxes, arrows, tables, trees, charts
 - [Broken art]({URL}broken/): causes and cures
+- [Big text letters]({URL}text-banner/): seven styles
+- [Image to ASCII]({URL}image-to-ascii/): pictures and logos to letters or dots
+- [Art for developer projects]({URL}mascots/): snake for Python, crab for Rust, penguin for Linux, whale for Docker
+- [Installing for AI agents]({URL}ai-agents/): skill, Claude Code plugin, MCP server
+
+## Themes
+{chr(10).join(f"- [{x[2]}]({URL}{x[0]}/): {x[3]}" for x in SETS)}
 
 ## Subjects
 {names}
@@ -205,3 +258,4 @@ if __name__ == "__main__":
     if (docs / "art").exists():
         shutil.rmtree(docs / "art")
     print(build(docs), "pages")
+    (ROOT / "README.md").write_bytes(readme_subjects((ROOT / "README.md").read_text(encoding="utf-8")).encode("utf-8"))
