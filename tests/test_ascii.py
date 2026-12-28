@@ -278,3 +278,9 @@ def test_site_is_fresh(tmp_path):
             for link in re.findall(r'(?:href|src)="([^"#:]+)"', text):
                 to = (tmp_path / n).parent / link
                 assert to.exists(), f"{n} -> {link}"
+
+
+def test_readme_counts_are_true():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert f"{len(PIECES)} finished pieces of {len({p['subject'] for p in PIECES})} subjects" in text
+    assert f"{sum(p['plain'] for p in PIECES)} pictures also come" in text

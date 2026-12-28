@@ -3,7 +3,7 @@
   <img alt="ASCII art toolbox: finished art, README banners and text tools" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**ASCII art worth pasting, for people and for their AI agents.** 317 finished pieces of 77 subjects, picture banners for your README, big text titles, and boxes, tables and arrows that line up. One Python file, no packages, no network.
+**ASCII art worth pasting, for people and for their AI agents.** 308 finished pieces of 75 subjects, picture banners for your README, big text titles, and boxes, tables and arrows that line up. One Python file, no packages, no network.
 
 AI models are bad at drawing ASCII art: they write it one character at a time and cannot see it. With this skill your agent takes finished art instead. Install it once, then just ask.
 
@@ -37,25 +37,25 @@ gemini extensions install https://github.com/Dukotah/ascii-art-toolbox
 ## What you get
 
 ```text
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⢀⡄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣄⢠⠊⠰⠱⠙⠙⢽⠵⠺⣿⢖⣦⣖⣦⡖⢟⣉⣁⡱⠙⠑⠂⠦⠤⡀
-⠀⢐⡜⢦⣔⣶⣶⣶⣶⣤⠈⣏⢪⠑⡓⢆⠄⠢⠀⠀⣣⡀⠣⡉⠉⢓⣷⡤⠀⠁⠙⠵⢄⡈⠒⠾⣽⣤⣤⣀
-⠀⡰⠇⠤⡿⣿⡗⣵⣿⡡⢐⠿⢸⠀⢀⠀⠉⠢⠄⠀⣹⣿⡄⠶⡀⠀⢽⣏⡕⡀⡀⠐⢗⢇⣧⠀⠨⢿⡫⣏⣿⡄
-⢸⡕⢩⠭⠾⣾⠀⢹⣀⠈⠲⡁⢾⣦⢬⠐⠀⠀⠅⠀⢸⣿⣟⡄⡑⠂⣼⣻⣜⢐⠰⢠⡨⣺⢸⣔⢔⢽⢳⣗⣍⠙⡶⡀
-⢘⢇⢈⠲⠦⢉⠃⢘⡥⠔⢫⢞⡿⢭⢍⡴⡠⡤⣎⢀⢴⣿⣿⡂⢥⣶⢿⣣⡳⡱⣑⢒⠣⢝⢆⣿⣣⡟⡸⡇⢖⡡⢼⣅
-⠈⢎⣎⣗⠈⠐⠅⠈⢓⣳⠗⢙⠵⣩⡣⡱⣃⣮⠃⣠⣹⢝⢚⣬⡿⣹⢺⣪⢺⢌⠆⢕⢽⢱⣽⣟⣕⡇⡪⠩⣧⡒⡝⡾⡍
-⠀⠈⠘⠝⠓⢨⠀⠀⡄⢔⢼⢃⣅⢟⣢⡗⣕⣭⢤⡗⡗⡕⣜⣗⢯⡾⡭⡪⡵⡑⠵⡑⢽⢱⣽⡪⢪⢗⣠⢀⢷⡘⡜⣮⣶
-⠀⠀⠀⢘⢤⣾⣼⣪⢟⢿⢶⣿⡭⣗⣥⣾⠟⢡⠫⡐⣕⣽⡻⠺⡙⡎⣂⣆⡬⡪⠨⣕⠜⢺⣖⣢⣹⣯⠇⠈⣿⣖⢧⣎⣯⢀
-⠀⠀⠀⠀⠻⢿⠽⠏⠀⠉⠺⠉⠉⡉⠀⠐⢴⢐⡑⣝⡺⣧⡣⢧⡺⠍⢆⣦⣵⡶⣿⠃⠀⠀⢿⡳⣹⡟⠀⠀⠻⢺⣯⣳⣯⠿⣶⡀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠃⠪⣷⣷⢸⠂⢨⣳⠼⠋⠀⠀⠀⠀⠀⠌⣿⣻⠁⠀⠀⠀⢸⣳⡿⠁⠀⠀⠀⠀⠛⠻⢿⣿⣧⡕
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢜⣿⣿⠃⠀⣸⡎⠀⠀⠀⠀⠀⠀⠀⢂⢸⡷⡄⠀⠀⢀⠾⣿⠁
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡸⣿⡏⠀⢀⡿⠁⠀⠀⠀⠀⠀⠀⠀⢀⠸⢻⠕⠀⠀⠈⣯⢾
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⣿⡈⢸⡞⠁⠀⠀⠀⠀⠀⠀⠀⠀⡀⣾⠋⠀⠀⠀⠀⢫⢽⡀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⢠⠀⣀⡾⠀⠀⠀⠀⠀⠀⠀⠀⠤⠐⣤⡏⠀⠀⠀⠀⠀⣸⢧⣷⡄
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⢠⡿⣿⡟⠁⠀⠀⠀⠀⠀⠀⠀⠙⠚⠛⠛⠀⠀⠀⠀⠀⠀⠈⠛⠛⠃
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⢎⣏⣂⣸⡇⠉⡇
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⢲⢞⢳
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠙
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣤⣄⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣄⢠⠞⠡⠐⠈⠉⢩⠙⠚⣫⢛⠳⢚⣓⡚⠋⡉⡁⡈⠉⠓⠲⠦⢤⡀
+⠀⢰⡜⢶⡴⣒⣒⢒⡲⠤⠞⡈⢋⠀⠒⠄⠀⠄⠀⠀⢢⡀⠥⡉⠉⠛⣶⡤⠀⠁⠑⠵⣀⡀⠐⠦⠹⠤⢤⣄
+⠀⣸⢧⠴⢃⣿⡯⣮⣿⡁⠐⠿⢸⠀⢀⠀⠁⠂⠄⠀⢻⣷⡄⠴⡀⠀⢹⣯⡡⢀⠀⠠⣚⡎⣧⠀⠨⢿⡶⣌⡹⡆
+⢸⡅⢠⠤⠶⣾⠀⢫⣀⠈⠢⡁⢾⣦⣤⠁⠀⠀⡁⠀⢸⣿⣿⡀⡑⠀⣼⢿⣜⣀⢨⠠⡠⣞⢸⣤⠰⣹⢳⣾⢠⠉⢳⡄
+⢼⡀⢈⠲⠦⠉⠃⢘⡥⠔⢣⢿⡾⢭⣕⢤⢄⢤⣆⠀⣸⣿⣿⡓⢤⣶⣿⣏⣗⢇⡇⣚⠢⡝⣖⣿⣳⡗⠸⠧⢳⡀⠸⣅⡀
+⠘⢦⠂⣗⠈⠀⠅⠈⠓⣶⠷⢙⠵⣩⡎⣕⣇⣵⠃⣠⣽⣻⢛⣼⣿⣻⣺⣫⢞⡎⡆⢴⢽⣹⣾⡿⣝⡇⢺⠳⡀⠆⢇⠸⣟
+⠀⠈⠙⢦⠑⢠⠀⠀⠨⢠⠼⣃⣡⢻⣡⡷⣱⣽⣰⡿⡝⡆⣾⣿⢿⢾⡯⡋⣷⣋⠮⡖⣟⢺⣿⡝⢽⠇⢸⢠⡇⡘⡙⣦⢳
+⠀⠀⠀⢸⡠⣾⡼⢈⣝⠻⢾⡿⠯⠛⣁⡻⠟⢃⢏⠖⣕⣿⡿⠹⡙⡗⣑⣄⣕⠮⠈⣡⠴⢲⡘⣠⢽⢃⡏⠘⡆⣑⣧⡆⠯⣄
+⠀⠀⠀⠀⠳⢬⡴⠏⠀⠙⢲⡐⢯⡉⠁⠙⣆⠀⠃⣟⠽⢏⣃⣥⡤⠭⣄⠢⣷⡷⣰⠇⠀⠈⣧⢹⠃⡞⠀⠀⠳⣬⡨⣿⣷⢌⠳⡄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢦⠉⣝⢳⣸⣟⡆⢃⡴⠋⠀⠁⠀⠀⠈⣧⠹⢰⠁⠀⠀⠀⢹⠐⡼⠃⠀⠀⠀⠈⠓⠲⣍⣛⣃⡟
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡄⣿⢨⡏⢧⠀⡟⠀⠀⠀⠀⠀⠀⠀⢺⢰⠸⡆⠀⠀⢀⡟⢸⡃⠀⠀⠀⠀⠀⠀⠀⠀⠈⠈
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⣿⢸⠅⡼⡼⠁⠀⠀⠀⠀⠀⠀⠀⢸⡆⢣⡟⠀⠀⠈⡇⢸⠄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⢼⠘⢚⡽⠁⠀⠀⠀⠀⠀⠀⠀⠀⡼⢡⠏⠀⠀⠀⠀⢻⢸⡄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢨⠇⠀⡀⣼⠃⠀⠀⠀⠀⠀⠀⠠⣰⠖⢃⡟⠀⠀⠀⠀⠀⣸⡴⢷⣄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠞⣨⡋⡼⠃⠀⠀⠀⠀⠀⠀⠀⠙⠓⠚⠚⠀⠀⠀⠀⠀⠀⠈⠓⠚⠃
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢾⣉⣀⣰⡷⠃⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡇⢴⢳
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠛
 ```
 
 | You want | Command |
@@ -104,7 +104,7 @@ The script is `skills/ascii-art/scripts/ascii.py` and needs Python 3.8 or newer.
 
 ## Good to know
 
-- Most pieces are braille dots, which show far more detail in the same space. 45 pictures also come in plain ASCII letters: add `--plain`.
+- Most pieces are braille dots, which show far more detail in the same space. 42 pictures also come in plain ASCII letters: add `--plain`.
 - Pieces marked "light" are drawn for light text on a dark ground. On white they look like a photo negative; "ink" pieces are right on both.
 - Not made for photographs, vector logos, or big diagrams. For those, use an image, or [Mermaid](https://mermaid.js.org).
 

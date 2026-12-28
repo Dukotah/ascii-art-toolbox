@@ -376,7 +376,7 @@ def library():
 def _stem(w):
     if w.endswith(("ss", "us")):
         return w
-    for a, b in (("ies", "y"), ("ves", "f"), ("sses", "ss"), ("uses", "us"), ("xes", "x"), ("ches", "ch"), ("shes", "sh"), ("s", "")):
+    for a, b in (("ies", "y"), ("ves", "f"), ("sses", "ss"), ("tuses", "tus"), ("puses", "pus"), ("xes", "x"), ("ches", "ch"), ("shes", "sh"), ("s", "")):
         if w.endswith(a) and len(w) > len(a) + 1:
             return w[:-len(a)] + b
     return w
