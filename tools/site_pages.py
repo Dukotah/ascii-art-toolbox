@@ -109,7 +109,7 @@ def build(out):
     pieces, subjects = art.library(), {}
     for p in pieces:
         subjects.setdefault(p["subject"], []).append(p)
-    W = lambda path, text: ((out / path).parent.mkdir(parents=True, exist_ok=True), (out / path).write_text(text, encoding="utf-8", newline="\n"))
+    W = lambda path, text: ((out / path).parent.mkdir(parents=True, exist_ok=True), (out / path).write_bytes(text.encode("utf-8")))
     urls = [""]
     cards = []
     for s in sorted(subjects):
