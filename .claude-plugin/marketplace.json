@@ -1,0 +1,14 @@
+{
+  "name": "ascii-art-toolbox",
+  "owner": {
+    "name": "Dukotah"
+  },
+  "description": "Finished ASCII art, big text banners, README banners and text layout tools for AI agents. Offline, no packages.",
+  "plugins": [
+    {
+      "name": "ascii-art",
+      "source": "./",
+      "description": "Finished ASCII art, big text banners, README banners and text layout tools for AI agents. Offline, no packages."
+    }
+  ]
+}

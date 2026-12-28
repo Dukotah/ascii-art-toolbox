@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ascii-art",
+  "version": "0.1.0",
+  "description": "Finished ASCII art, big text banners, README banners and text layout tools for AI agents. Offline, no packages."
+}

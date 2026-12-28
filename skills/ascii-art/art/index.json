@@ -1,0 +1,6754 @@
+{
+"license": "CC0-1.0",
+"pieces": [
+{
+"id": "astronaut-dots-16",
+"subject": "astronaut",
+"also": [
+"spaceman",
+"cosmonaut"
+],
+"tags": [
+"space",
+"moon",
+"nasa",
+"explore"
+],
+"style": "dots",
+"width": 16,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "Buzz Aldrin on the Moon",
+"file": "astronaut/astronaut-dots-16.txt",
+"credit": "NASA/Neil Armstrong, “Astronaut Buzz Aldrin Walks on the Moon”, 1969 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/as11-40-5903"
+},
+{
+"id": "astronaut-dots-27",
+"subject": "astronaut",
+"also": [
+"spaceman",
+"cosmonaut"
+],
+"tags": [
+"space",
+"moon",
+"nasa",
+"explore"
+],
+"style": "dots",
+"width": 27,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "Buzz Aldrin on the Moon",
+"file": "astronaut/astronaut-dots-27.txt",
+"credit": "NASA/Neil Armstrong, “Astronaut Buzz Aldrin Walks on the Moon”, 1969 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/as11-40-5903"
+},
+{
+"id": "astronaut-dots-42",
+"subject": "astronaut",
+"also": [
+"spaceman",
+"cosmonaut"
+],
+"tags": [
+"space",
+"moon",
+"nasa",
+"explore"
+],
+"style": "dots",
+"width": 42,
+"height": 38,
+"plain": false,
+"ink": false,
+"about": "Buzz Aldrin on the Moon",
+"file": "astronaut/astronaut-dots-42.txt",
+"credit": "NASA/Neil Armstrong, “Astronaut Buzz Aldrin Walks on the Moon”, 1969 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/as11-40-5903"
+},
+{
+"id": "astronaut-letters-44",
+"subject": "astronaut",
+"also": [
+"spaceman",
+"cosmonaut"
+],
+"tags": [
+"space",
+"moon",
+"nasa",
+"explore"
+],
+"style": "letters",
+"width": 44,
+"height": 41,
+"plain": true,
+"ink": false,
+"about": "Buzz Aldrin on the Moon",
+"file": "astronaut/astronaut-letters-44.txt",
+"credit": "NASA/Neil Armstrong, “Astronaut Buzz Aldrin Walks on the Moon”, 1969 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/as11-40-5903"
+},
+{
+"id": "hot-air-balloon-dots-21",
+"subject": "hot air balloon",
+"also": [
+"balloon",
+"airship"
+],
+"tags": [
+"sky",
+"fly",
+"travel"
+],
+"style": "dots",
+"width": 21,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "striped balloon with its basket",
+"file": "hot-air-balloon/hot-air-balloon-dots-21.txt",
+"credit": "Pál Szinyei Merse, “The Balloon”, 1878 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Szinyei_Merse,_P%C3%A1l_-_The_Balloon_-_Google_Art_Project.jpg"
+},
+{
+"id": "hot-air-balloon-dots-35",
+"subject": "hot air balloon",
+"also": [
+"balloon",
+"airship"
+],
+"tags": [
+"sky",
+"fly",
+"travel"
+],
+"style": "dots",
+"width": 35,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "striped balloon with its basket",
+"file": "hot-air-balloon/hot-air-balloon-dots-35.txt",
+"credit": "Pál Szinyei Merse, “The Balloon”, 1878 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Szinyei_Merse,_P%C3%A1l_-_The_Balloon_-_Google_Art_Project.jpg"
+},
+{
+"id": "hot-air-balloon-dots-57",
+"subject": "hot air balloon",
+"also": [
+"balloon",
+"airship"
+],
+"tags": [
+"sky",
+"fly",
+"travel"
+],
+"style": "dots",
+"width": 57,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "striped balloon with its basket",
+"file": "hot-air-balloon/hot-air-balloon-dots-57.txt",
+"credit": "Pál Szinyei Merse, “The Balloon”, 1878 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Szinyei_Merse,_P%C3%A1l_-_The_Balloon_-_Google_Art_Project.jpg"
+},
+{
+"id": "hot-air-balloon-letters-60",
+"subject": "hot air balloon",
+"also": [
+"balloon",
+"airship"
+],
+"tags": [
+"sky",
+"fly",
+"travel"
+],
+"style": "letters",
+"width": 60,
+"height": 42,
+"plain": true,
+"ink": false,
+"about": "striped balloon with its basket",
+"file": "hot-air-balloon/hot-air-balloon-letters-60.txt",
+"credit": "Pál Szinyei Merse, “The Balloon”, 1878 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Szinyei_Merse,_P%C3%A1l_-_The_Balloon_-_Google_Art_Project.jpg"
+},
+{
+"id": "eye-dots-20",
+"subject": "eye",
+"also": [
+"eyeball"
+],
+"tags": [
+"see",
+"watch",
+"surreal",
+"vision",
+"balloon"
+],
+"style": "dots",
+"width": 20,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "an eye as a balloon, after Redon",
+"file": "eye/eye-dots-20.txt",
+"credit": "Odilon Redon, “The Eye, Like a Strange Balloon, Moves Towards Infinity”, 1882 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/79332"
+},
+{
+"id": "eye-dots-33",
+"subject": "eye",
+"also": [
+"eyeball"
+],
+"tags": [
+"see",
+"watch",
+"surreal",
+"vision",
+"balloon"
+],
+"style": "dots",
+"width": 33,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "an eye as a balloon, after Redon",
+"file": "eye/eye-dots-33.txt",
+"credit": "Odilon Redon, “The Eye, Like a Strange Balloon, Moves Towards Infinity”, 1882 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/79332"
+},
+{
+"id": "eye-dots-53",
+"subject": "eye",
+"also": [
+"eyeball"
+],
+"tags": [
+"see",
+"watch",
+"surreal",
+"vision",
+"balloon"
+],
+"style": "dots",
+"width": 53,
+"height": 38,
+"plain": false,
+"ink": true,
+"about": "an eye as a balloon, after Redon",
+"file": "eye/eye-dots-53.txt",
+"credit": "Odilon Redon, “The Eye, Like a Strange Balloon, Moves Towards Infinity”, 1882 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/79332"
+},
+{
+"id": "eye-letters-56",
+"subject": "eye",
+"also": [
+"eyeball"
+],
+"tags": [
+"see",
+"watch",
+"surreal",
+"vision",
+"balloon"
+],
+"style": "letters",
+"width": 56,
+"height": 41,
+"plain": true,
+"ink": true,
+"about": "an eye as a balloon, after Redon",
+"file": "eye/eye-letters-56.txt",
+"credit": "Odilon Redon, “The Eye, Like a Strange Balloon, Moves Towards Infinity”, 1882 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/79332"
+},
+{
+"id": "bat-dots-29",
+"subject": "bat",
+"also": [
+"vampire bat"
+],
+"tags": [
+"animal",
+"night",
+"halloween"
+],
+"style": "dots",
+"width": 29,
+"height": 4,
+"plain": false,
+"ink": true,
+"about": "wings spread",
+"file": "bat/bat-dots-29.txt",
+"credit": "Josiah Wood Whymper, “A long-eared bat flying over a churchyard. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/th8k67se/images?id=yp6mkb6j"
+},
+{
+"id": "bat-dots-48",
+"subject": "bat",
+"also": [
+"vampire bat"
+],
+"tags": [
+"animal",
+"night",
+"halloween"
+],
+"style": "dots",
+"width": 48,
+"height": 7,
+"plain": false,
+"ink": true,
+"about": "wings spread",
+"file": "bat/bat-dots-48.txt",
+"credit": "Josiah Wood Whymper, “A long-eared bat flying over a churchyard. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/th8k67se/images?id=yp6mkb6j"
+},
+{
+"id": "bat-dots-78",
+"subject": "bat",
+"also": [
+"vampire bat"
+],
+"tags": [
+"animal",
+"night",
+"halloween"
+],
+"style": "dots",
+"width": 78,
+"height": 11,
+"plain": false,
+"ink": true,
+"about": "wings spread",
+"file": "bat/bat-dots-78.txt",
+"credit": "Josiah Wood Whymper, “A long-eared bat flying over a churchyard. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/th8k67se/images?id=yp6mkb6j"
+},
+{
+"id": "bat-letters-76",
+"subject": "bat",
+"also": [
+"vampire bat"
+],
+"tags": [
+"animal",
+"night",
+"halloween"
+],
+"style": "letters",
+"width": 76,
+"height": 11,
+"plain": true,
+"ink": true,
+"about": "wings spread",
+"file": "bat/bat-letters-76.txt",
+"credit": "Josiah Wood Whymper, “A long-eared bat flying over a churchyard. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/th8k67se/images?id=yp6mkb6j"
+},
+{
+"id": "bear-dots-28",
+"subject": "bear",
+"also": [
+"brown bear",
+"grizzly"
+],
+"tags": [
+"animal",
+"forest",
+"strong"
+],
+"style": "dots",
+"width": 28,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bear/bear-dots-28.txt",
+"credit": "Antoine Louis Barye, “Mississippi Bear”, 1836 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/22868"
+},
+{
+"id": "bear-dots-47",
+"subject": "bear",
+"also": [
+"brown bear",
+"grizzly"
+],
+"tags": [
+"animal",
+"forest",
+"strong"
+],
+"style": "dots",
+"width": 47,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bear/bear-dots-47.txt",
+"credit": "Antoine Louis Barye, “Mississippi Bear”, 1836 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/22868"
+},
+{
+"id": "bear-dots-75",
+"subject": "bear",
+"also": [
+"brown bear",
+"grizzly"
+],
+"tags": [
+"animal",
+"forest",
+"strong"
+],
+"style": "dots",
+"width": 75,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bear/bear-dots-75.txt",
+"credit": "Antoine Louis Barye, “Mississippi Bear”, 1836 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/22868"
+},
+{
+"id": "bear-letters-74",
+"subject": "bear",
+"also": [
+"brown bear",
+"grizzly"
+],
+"tags": [
+"animal",
+"forest",
+"strong"
+],
+"style": "letters",
+"width": 74,
+"height": 22,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bear/bear-letters-74.txt",
+"credit": "Antoine Louis Barye, “Mississippi Bear”, 1836 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/22868"
+},
+{
+"id": "beetle-dots-28",
+"subject": "beetle",
+"also": [
+"bug",
+"stag beetle",
+"insect"
+],
+"tags": [
+"animal",
+"insect",
+"debug"
+],
+"style": "dots",
+"width": 28,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "stag beetle, after Dürer",
+"file": "beetle/beetle-dots-28.txt",
+"credit": "Albrecht Dürer, “Stag Beetle”, 1505 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hirschk%C3%A4fer_(1505).jpg"
+},
+{
+"id": "beetle-dots-48",
+"subject": "beetle",
+"also": [
+"bug",
+"stag beetle",
+"insect"
+],
+"tags": [
+"animal",
+"insect",
+"debug"
+],
+"style": "dots",
+"width": 48,
+"height": 23,
+"plain": false,
+"ink": true,
+"about": "stag beetle, after Dürer",
+"file": "beetle/beetle-dots-48.txt",
+"credit": "Albrecht Dürer, “Stag Beetle”, 1505 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hirschk%C3%A4fer_(1505).jpg"
+},
+{
+"id": "beetle-dots-78",
+"subject": "beetle",
+"also": [
+"bug",
+"stag beetle",
+"insect"
+],
+"tags": [
+"animal",
+"insect",
+"debug"
+],
+"style": "dots",
+"width": 78,
+"height": 36,
+"plain": false,
+"ink": true,
+"about": "stag beetle, after Dürer",
+"file": "beetle/beetle-dots-78.txt",
+"credit": "Albrecht Dürer, “Stag Beetle”, 1505 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hirschk%C3%A4fer_(1505).jpg"
+},
+{
+"id": "bison-dots-30",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 30,
+"height": 9,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "bison/bison-dots-30.txt",
+"credit": "Abdul Cigarettes, “American Bison, from the Animals of the World series (T180), issued by Abdul Cigarettes”, 1881 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/631326"
+},
+{
+"id": "bison-dots-48",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 48,
+"height": 16,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "bison/bison-dots-48.txt",
+"credit": "Abdul Cigarettes, “American Bison, from the Animals of the World series (T180), issued by Abdul Cigarettes”, 1881 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/631326"
+},
+{
+"id": "bison-dots-78",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 78,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "bison/bison-dots-78.txt",
+"credit": "Abdul Cigarettes, “American Bison, from the Animals of the World series (T180), issued by Abdul Cigarettes”, 1881 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/631326"
+},
+{
+"id": "bison-2-dots-29",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 29,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bison/bison-2-dots-29.txt",
+"credit": "Webb, J., “Zoological Society of London: an American bison. Coloured etching by J. Webb” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/d7mptefe/images?id=tq3wdg3r"
+},
+{
+"id": "bison-2-dots-48",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 48,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bison/bison-2-dots-48.txt",
+"credit": "Webb, J., “Zoological Society of London: an American bison. Coloured etching by J. Webb” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/d7mptefe/images?id=tq3wdg3r"
+},
+{
+"id": "bison-2-dots-78",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "dots",
+"width": 78,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bison/bison-2-dots-78.txt",
+"credit": "Webb, J., “Zoological Society of London: an American bison. Coloured etching by J. Webb” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/d7mptefe/images?id=tq3wdg3r"
+},
+{
+"id": "bison-2-letters-76",
+"subject": "bison",
+"also": [
+"buffalo"
+],
+"tags": [
+"animal",
+"strong",
+"gnu"
+],
+"style": "letters",
+"width": 76,
+"height": 25,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "bison/bison-2-letters-76.txt",
+"credit": "Webb, J., “Zoological Society of London: an American bison. Coloured etching by J. Webb” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/d7mptefe/images?id=tq3wdg3r"
+},
+{
+"id": "moth-dots-30",
+"subject": "moth",
+"also": [
+"butterfly"
+],
+"tags": [
+"animal",
+"insect",
+"wings",
+"night"
+],
+"style": "dots",
+"width": 30,
+"height": 6,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "moth/moth-dots-30.txt",
+"credit": "Wenceslaus Hollar, “Muscarum Scarabeorum, vermiumque Variae Figure & Formae: A Moth, Three Butterflies and Two Beetles”, 1646 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2006.120"
+},
+{
+"id": "moth-dots-50",
+"subject": "moth",
+"also": [
+"butterfly"
+],
+"tags": [
+"animal",
+"insect",
+"wings",
+"night"
+],
+"style": "dots",
+"width": 50,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "moth/moth-dots-50.txt",
+"credit": "Wenceslaus Hollar, “Muscarum Scarabeorum, vermiumque Variae Figure & Formae: A Moth, Three Butterflies and Two Beetles”, 1646 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2006.120"
+},
+{
+"id": "moth-dots-80",
+"subject": "moth",
+"also": [
+"butterfly"
+],
+"tags": [
+"animal",
+"insect",
+"wings",
+"night"
+],
+"style": "dots",
+"width": 80,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "moth/moth-dots-80.txt",
+"credit": "Wenceslaus Hollar, “Muscarum Scarabeorum, vermiumque Variae Figure & Formae: A Moth, Three Butterflies and Two Beetles”, 1646 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2006.120"
+},
+{
+"id": "butterfly-dots-30",
+"subject": "butterfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings",
+"plant"
+],
+"style": "dots",
+"width": 30,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "with leaves",
+"file": "butterfly/butterfly-dots-30.txt",
+"credit": "“A yellow butterfly with two 'eyes'. Gouache painting on mica by an Indian artist” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/f7tv2esv/images?id=nc5nh676"
+},
+{
+"id": "butterfly-dots-49",
+"subject": "butterfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings",
+"plant"
+],
+"style": "dots",
+"width": 49,
+"height": 23,
+"plain": false,
+"ink": false,
+"about": "with leaves",
+"file": "butterfly/butterfly-dots-49.txt",
+"credit": "“A yellow butterfly with two 'eyes'. Gouache painting on mica by an Indian artist” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/f7tv2esv/images?id=nc5nh676"
+},
+{
+"id": "butterfly-dots-79",
+"subject": "butterfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings",
+"plant"
+],
+"style": "dots",
+"width": 79,
+"height": 37,
+"plain": false,
+"ink": false,
+"about": "with leaves",
+"file": "butterfly/butterfly-dots-79.txt",
+"credit": "“A yellow butterfly with two 'eyes'. Gouache painting on mica by an Indian artist” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/f7tv2esv/images?id=nc5nh676"
+},
+{
+"id": "buddha-dots-20",
+"subject": "buddha",
+"also": [
+"zen",
+"meditation"
+],
+"tags": [
+"calm",
+"peace",
+"statue"
+],
+"style": "dots",
+"width": 20,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "buddha/buddha-dots-20.txt",
+"credit": "Paul Gauguin, “Buddha, from the Suite of Late Wood-Block Prints”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/61358"
+},
+{
+"id": "buddha-dots-32",
+"subject": "buddha",
+"also": [
+"zen",
+"meditation"
+],
+"tags": [
+"calm",
+"peace",
+"statue"
+],
+"style": "dots",
+"width": 32,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "buddha/buddha-dots-32.txt",
+"credit": "Paul Gauguin, “Buddha, from the Suite of Late Wood-Block Prints”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/61358"
+},
+{
+"id": "buddha-dots-53",
+"subject": "buddha",
+"also": [
+"zen",
+"meditation"
+],
+"tags": [
+"calm",
+"peace",
+"statue"
+],
+"style": "dots",
+"width": 53,
+"height": 40,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "buddha/buddha-dots-53.txt",
+"credit": "Paul Gauguin, “Buddha, from the Suite of Late Wood-Block Prints”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/61358"
+},
+{
+"id": "cactus-dots-22",
+"subject": "cactus",
+"also": [
+"succulent"
+],
+"tags": [
+"plant",
+"desert"
+],
+"style": "dots",
+"width": 22,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cactus/cactus-dots-22.txt",
+"credit": "Ihle, Johann-Eberhard, 1727-1814., “Turk's cap cactus (Melocactus communis): flowering plant. Coloured etching by J. Pass, c. 1800, after J. Ihle” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s4ec92jt/images?id=d2thbsma"
+},
+{
+"id": "cactus-dots-40",
+"subject": "cactus",
+"also": [
+"succulent"
+],
+"tags": [
+"plant",
+"desert"
+],
+"style": "dots",
+"width": 40,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cactus/cactus-dots-40.txt",
+"credit": "Ihle, Johann-Eberhard, 1727-1814., “Turk's cap cactus (Melocactus communis): flowering plant. Coloured etching by J. Pass, c. 1800, after J. Ihle” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s4ec92jt/images?id=d2thbsma"
+},
+{
+"id": "cactus-dots-64",
+"subject": "cactus",
+"also": [
+"succulent"
+],
+"tags": [
+"plant",
+"desert"
+],
+"style": "dots",
+"width": 64,
+"height": 40,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cactus/cactus-dots-64.txt",
+"credit": "Ihle, Johann-Eberhard, 1727-1814., “Turk's cap cactus (Melocactus communis): flowering plant. Coloured etching by J. Pass, c. 1800, after J. Ihle” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s4ec92jt/images?id=d2thbsma"
+},
+{
+"id": "camel-dots-30",
+"subject": "camel",
+"also": [],
+"tags": [
+"animal",
+"desert",
+"perl",
+"ocaml"
+],
+"style": "dots",
+"width": 30,
+"height": 12,
+"plain": false,
+"ink": false,
+"about": "two humps",
+"file": "camel/camel-dots-30.txt",
+"credit": "Cornelis Saftleven, “A Camel”, 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/74217"
+},
+{
+"id": "camel-dots-48",
+"subject": "camel",
+"also": [],
+"tags": [
+"animal",
+"desert",
+"perl",
+"ocaml"
+],
+"style": "dots",
+"width": 48,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "two humps",
+"file": "camel/camel-dots-48.txt",
+"credit": "Cornelis Saftleven, “A Camel”, 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/74217"
+},
+{
+"id": "camel-dots-78",
+"subject": "camel",
+"also": [],
+"tags": [
+"animal",
+"desert",
+"perl",
+"ocaml"
+],
+"style": "dots",
+"width": 78,
+"height": 33,
+"plain": false,
+"ink": false,
+"about": "two humps",
+"file": "camel/camel-dots-78.txt",
+"credit": "Cornelis Saftleven, “A Camel”, 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/74217"
+},
+{
+"id": "camel-letters-76",
+"subject": "camel",
+"also": [],
+"tags": [
+"animal",
+"desert",
+"perl",
+"ocaml"
+],
+"style": "letters",
+"width": 76,
+"height": 33,
+"plain": true,
+"ink": false,
+"about": "two humps",
+"file": "camel/camel-letters-76.txt",
+"credit": "Cornelis Saftleven, “A Camel”, 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/74217"
+},
+{
+"id": "cat-dots-30",
+"subject": "cat",
+"also": [
+"kitty",
+"kitten",
+"tabby"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "striped cat, asleep",
+"file": "cat/cat-dots-30.txt",
+"credit": "Cornelis Visscher, “The Large Cat”, 1657 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/9372"
+},
+{
+"id": "cat-dots-48",
+"subject": "cat",
+"also": [
+"kitty",
+"kitten",
+"tabby"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 48,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "striped cat, asleep",
+"file": "cat/cat-dots-48.txt",
+"credit": "Cornelis Visscher, “The Large Cat”, 1657 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/9372"
+},
+{
+"id": "cat-dots-78",
+"subject": "cat",
+"also": [
+"kitty",
+"kitten",
+"tabby"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 78,
+"height": 29,
+"plain": false,
+"ink": false,
+"about": "striped cat, asleep",
+"file": "cat/cat-dots-78.txt",
+"credit": "Cornelis Visscher, “The Large Cat”, 1657 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/9372"
+},
+{
+"id": "cat-2-dots-29",
+"subject": "cat",
+"also": [
+"black cat"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 29,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "black cat, back arched",
+"file": "cat/cat-2-dots-29.txt",
+"credit": "Théophile-Alexandre Pierre Steinlen, “Cat Arching Its Back”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/49629"
+},
+{
+"id": "cat-2-dots-48",
+"subject": "cat",
+"also": [
+"black cat"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 48,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "black cat, back arched",
+"file": "cat/cat-2-dots-48.txt",
+"credit": "Théophile-Alexandre Pierre Steinlen, “Cat Arching Its Back”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/49629"
+},
+{
+"id": "cat-2-dots-77",
+"subject": "cat",
+"also": [
+"black cat"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 77,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "black cat, back arched",
+"file": "cat/cat-2-dots-77.txt",
+"credit": "Théophile-Alexandre Pierre Steinlen, “Cat Arching Its Back”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/49629"
+},
+{
+"id": "cat-2-letters-76",
+"subject": "cat",
+"also": [
+"black cat"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "letters",
+"width": 76,
+"height": 20,
+"plain": true,
+"ink": true,
+"about": "black cat, back arched",
+"file": "cat/cat-2-letters-76.txt",
+"credit": "Théophile-Alexandre Pierre Steinlen, “Cat Arching Its Back”, 1898 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/49629"
+},
+{
+"id": "cow-dots-30",
+"subject": "cow",
+"also": [
+"cattle",
+"calf"
+],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 30,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cow/cow-dots-30.txt",
+"credit": "“A cow. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bejkdejg/images?id=fnvk6y2p"
+},
+{
+"id": "cow-dots-49",
+"subject": "cow",
+"also": [
+"cattle",
+"calf"
+],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 49,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cow/cow-dots-49.txt",
+"credit": "“A cow. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bejkdejg/images?id=fnvk6y2p"
+},
+{
+"id": "cow-dots-79",
+"subject": "cow",
+"also": [
+"cattle",
+"calf"
+],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 79,
+"height": 23,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cow/cow-dots-79.txt",
+"credit": "“A cow. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bejkdejg/images?id=fnvk6y2p"
+},
+{
+"id": "crab-dots-30",
+"subject": "crab",
+"also": [
+"rust",
+"ferris"
+],
+"tags": [
+"animal",
+"sea",
+"rust"
+],
+"style": "dots",
+"width": 30,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "seen from above",
+"file": "crab/crab-dots-30.txt",
+"credit": "John Chapman, “The soldier crab, in its shell and out of its shell;; the hermit crabin its shell and out of its shelll; bottom, the land crab. Coloured etching by J. Chapman,…” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b3kwna8x/images?id=nndcpejn"
+},
+{
+"id": "crab-dots-48",
+"subject": "crab",
+"also": [
+"rust",
+"ferris"
+],
+"tags": [
+"animal",
+"sea",
+"rust"
+],
+"style": "dots",
+"width": 48,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "seen from above",
+"file": "crab/crab-dots-48.txt",
+"credit": "John Chapman, “The soldier crab, in its shell and out of its shell;; the hermit crabin its shell and out of its shelll; bottom, the land crab. Coloured etching by J. Chapman,…” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b3kwna8x/images?id=nndcpejn"
+},
+{
+"id": "crab-dots-78",
+"subject": "crab",
+"also": [
+"rust",
+"ferris"
+],
+"tags": [
+"animal",
+"sea",
+"rust"
+],
+"style": "dots",
+"width": 78,
+"height": 24,
+"plain": false,
+"ink": true,
+"about": "seen from above",
+"file": "crab/crab-dots-78.txt",
+"credit": "John Chapman, “The soldier crab, in its shell and out of its shell;; the hermit crabin its shell and out of its shelll; bottom, the land crab. Coloured etching by J. Chapman,…” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b3kwna8x/images?id=nndcpejn"
+},
+{
+"id": "crab-letters-76",
+"subject": "crab",
+"also": [
+"rust",
+"ferris"
+],
+"tags": [
+"animal",
+"sea",
+"rust"
+],
+"style": "letters",
+"width": 76,
+"height": 24,
+"plain": true,
+"ink": true,
+"about": "seen from above",
+"file": "crab/crab-letters-76.txt",
+"credit": "John Chapman, “The soldier crab, in its shell and out of its shell;; the hermit crabin its shell and out of its shelll; bottom, the land crab. Coloured etching by J. Chapman,…” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b3kwna8x/images?id=nndcpejn"
+},
+{
+"id": "crocodile-dots-30",
+"subject": "crocodile",
+"also": [
+"alligator",
+"gator"
+],
+"tags": [
+"animal",
+"reptile"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "crocodile/crocodile-dots-30.txt",
+"credit": "“A crocodile in Egypt. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bpgp54a2/images?id=puxemwer"
+},
+{
+"id": "crocodile-dots-49",
+"subject": "crocodile",
+"also": [
+"alligator",
+"gator"
+],
+"tags": [
+"animal",
+"reptile"
+],
+"style": "dots",
+"width": 49,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "crocodile/crocodile-dots-49.txt",
+"credit": "“A crocodile in Egypt. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bpgp54a2/images?id=puxemwer"
+},
+{
+"id": "crocodile-dots-79",
+"subject": "crocodile",
+"also": [
+"alligator",
+"gator"
+],
+"tags": [
+"animal",
+"reptile"
+],
+"style": "dots",
+"width": 79,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "crocodile/crocodile-dots-79.txt",
+"credit": "“A crocodile in Egypt. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bpgp54a2/images?id=puxemwer"
+},
+{
+"id": "crocodile-letters-77",
+"subject": "crocodile",
+"also": [
+"alligator",
+"gator"
+],
+"tags": [
+"animal",
+"reptile"
+],
+"style": "letters",
+"width": 77,
+"height": 20,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "crocodile/crocodile-letters-77.txt",
+"credit": "“A crocodile in Egypt. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bpgp54a2/images?id=puxemwer"
+},
+{
+"id": "dog-dots-30",
+"subject": "dog",
+"also": [
+"hound",
+"puppy",
+"watchdog"
+],
+"tags": [
+"animal",
+"pet",
+"guard"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": true,
+"about": "standing",
+"file": "dog/dog-dots-30.txt",
+"credit": "Guercino, “Aldrovani Dog”, circa 1625 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:%27Aldrovani_Dog%27_by_Guercino,_Norton_Simon_Museum.JPG"
+},
+{
+"id": "dog-dots-50",
+"subject": "dog",
+"also": [
+"hound",
+"puppy",
+"watchdog"
+],
+"tags": [
+"animal",
+"pet",
+"guard"
+],
+"style": "dots",
+"width": 50,
+"height": 17,
+"plain": false,
+"ink": true,
+"about": "standing",
+"file": "dog/dog-dots-50.txt",
+"credit": "Guercino, “Aldrovani Dog”, circa 1625 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:%27Aldrovani_Dog%27_by_Guercino,_Norton_Simon_Museum.JPG"
+},
+{
+"id": "dog-dots-79",
+"subject": "dog",
+"also": [
+"hound",
+"puppy",
+"watchdog"
+],
+"tags": [
+"animal",
+"pet",
+"guard"
+],
+"style": "dots",
+"width": 79,
+"height": 26,
+"plain": false,
+"ink": true,
+"about": "standing",
+"file": "dog/dog-dots-79.txt",
+"credit": "Guercino, “Aldrovani Dog”, circa 1625 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:%27Aldrovani_Dog%27_by_Guercino,_Norton_Simon_Museum.JPG"
+},
+{
+"id": "dog-letters-76",
+"subject": "dog",
+"also": [
+"hound",
+"puppy",
+"watchdog"
+],
+"tags": [
+"animal",
+"pet",
+"guard"
+],
+"style": "letters",
+"width": 76,
+"height": 26,
+"plain": true,
+"ink": true,
+"about": "standing",
+"file": "dog/dog-letters-76.txt",
+"credit": "Guercino, “Aldrovani Dog”, circa 1625 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:%27Aldrovani_Dog%27_by_Guercino,_Norton_Simon_Museum.JPG"
+},
+{
+"id": "dog-2-dots-30",
+"subject": "dog",
+"also": [
+"puppy",
+"poodle"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": false,
+"about": "lying, shaggy",
+"file": "dog/dog-2-dots-30.txt",
+"credit": "Wenceslaus Hollar, “White dog”, 1649 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/360154"
+},
+{
+"id": "dog-2-dots-49",
+"subject": "dog",
+"also": [
+"puppy",
+"poodle"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 49,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "lying, shaggy",
+"file": "dog/dog-2-dots-49.txt",
+"credit": "Wenceslaus Hollar, “White dog”, 1649 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/360154"
+},
+{
+"id": "dog-2-dots-78",
+"subject": "dog",
+"also": [
+"puppy",
+"poodle"
+],
+"tags": [
+"animal",
+"pet"
+],
+"style": "dots",
+"width": 78,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "lying, shaggy",
+"file": "dog/dog-2-dots-78.txt",
+"credit": "Wenceslaus Hollar, “White dog”, 1649 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/360154"
+},
+{
+"id": "dragon-dots-30",
+"subject": "dragon",
+"also": [
+"wyrm",
+"chinese dragon",
+"japanese dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 30,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "coiled",
+"file": "dragon/dragon-dots-30.txt",
+"credit": "Katsushika Hokusai, “Hokusai Dragon”, 1844 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Hokusai_Dragon.jpg"
+},
+{
+"id": "dragon-dots-48",
+"subject": "dragon",
+"also": [
+"wyrm",
+"chinese dragon",
+"japanese dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 48,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "coiled",
+"file": "dragon/dragon-dots-48.txt",
+"credit": "Katsushika Hokusai, “Hokusai Dragon”, 1844 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Hokusai_Dragon.jpg"
+},
+{
+"id": "dragon-dots-78",
+"subject": "dragon",
+"also": [
+"wyrm",
+"chinese dragon",
+"japanese dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 78,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "coiled",
+"file": "dragon/dragon-dots-78.txt",
+"credit": "Katsushika Hokusai, “Hokusai Dragon”, 1844 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Hokusai_Dragon.jpg"
+},
+{
+"id": "dragon-2-dots-30",
+"subject": "dragon",
+"also": [
+"wyvern",
+"winged dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "old woodcut, winged",
+"file": "dragon/dragon-2-dots-30.txt",
+"credit": "“A winged dragon. Woodcut” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zxqyy6ra/images?id=y7ymnaab"
+},
+{
+"id": "dragon-2-dots-48",
+"subject": "dragon",
+"also": [
+"wyvern",
+"winged dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 48,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "old woodcut, winged",
+"file": "dragon/dragon-2-dots-48.txt",
+"credit": "“A winged dragon. Woodcut” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zxqyy6ra/images?id=y7ymnaab"
+},
+{
+"id": "dragon-2-dots-78",
+"subject": "dragon",
+"also": [
+"wyvern",
+"winged dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 78,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "old woodcut, winged",
+"file": "dragon/dragon-2-dots-78.txt",
+"credit": "“A winged dragon. Woodcut” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zxqyy6ra/images?id=y7ymnaab"
+},
+{
+"id": "dragon-2-letters-76",
+"subject": "dragon",
+"also": [
+"wyvern",
+"winged dragon"
+],
+"tags": [
+"myth",
+"fire",
+"monster",
+"fantasy"
+],
+"style": "letters",
+"width": 76,
+"height": 20,
+"plain": true,
+"ink": true,
+"about": "old woodcut, winged",
+"file": "dragon/dragon-2-letters-76.txt",
+"credit": "“A winged dragon. Woodcut” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zxqyy6ra/images?id=y7ymnaab"
+},
+{
+"id": "dragonfly-dots-30",
+"subject": "dragonfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "dragonfly/dragonfly-dots-30.txt",
+"credit": "Wenceslaus Hollar, “A Dragonfly, Ladybirds, and Butterflies, from Diversae Insectorum...Figurae”, after 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/18649"
+},
+{
+"id": "dragonfly-dots-50",
+"subject": "dragonfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings"
+],
+"style": "dots",
+"width": 50,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "dragonfly/dragonfly-dots-50.txt",
+"credit": "Wenceslaus Hollar, “A Dragonfly, Ladybirds, and Butterflies, from Diversae Insectorum...Figurae”, after 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/18649"
+},
+{
+"id": "dragonfly-dots-79",
+"subject": "dragonfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings"
+],
+"style": "dots",
+"width": 79,
+"height": 29,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "dragonfly/dragonfly-dots-79.txt",
+"credit": "Wenceslaus Hollar, “A Dragonfly, Ladybirds, and Butterflies, from Diversae Insectorum...Figurae”, after 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/18649"
+},
+{
+"id": "dragonfly-letters-78",
+"subject": "dragonfly",
+"also": [],
+"tags": [
+"animal",
+"insect",
+"wings"
+],
+"style": "letters",
+"width": 78,
+"height": 29,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "dragonfly/dragonfly-letters-78.txt",
+"credit": "Wenceslaus Hollar, “A Dragonfly, Ladybirds, and Butterflies, from Diversae Insectorum...Figurae”, after 1646 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/18649"
+},
+{
+"id": "duck-dots-30",
+"subject": "duck",
+"also": [
+"mallard",
+"rubber duck"
+],
+"tags": [
+"animal",
+"bird",
+"debug"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "duck/duck-dots-30.txt",
+"credit": "Francis Barlow, “A mallard duck. Engraving by J. Kip, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/weuvgauw/images?id=b52296h5"
+},
+{
+"id": "duck-dots-49",
+"subject": "duck",
+"also": [
+"mallard",
+"rubber duck"
+],
+"tags": [
+"animal",
+"bird",
+"debug"
+],
+"style": "dots",
+"width": 49,
+"height": 17,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "duck/duck-dots-49.txt",
+"credit": "Francis Barlow, “A mallard duck. Engraving by J. Kip, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/weuvgauw/images?id=b52296h5"
+},
+{
+"id": "duck-dots-78",
+"subject": "duck",
+"also": [
+"mallard",
+"rubber duck"
+],
+"tags": [
+"animal",
+"bird",
+"debug"
+],
+"style": "dots",
+"width": 78,
+"height": 27,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "duck/duck-dots-78.txt",
+"credit": "Francis Barlow, “A mallard duck. Engraving by J. Kip, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/weuvgauw/images?id=b52296h5"
+},
+{
+"id": "duck-letters-75",
+"subject": "duck",
+"also": [
+"mallard",
+"rubber duck"
+],
+"tags": [
+"animal",
+"bird",
+"debug"
+],
+"style": "letters",
+"width": 75,
+"height": 27,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "duck/duck-letters-75.txt",
+"credit": "Francis Barlow, “A mallard duck. Engraving by J. Kip, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/weuvgauw/images?id=b52296h5"
+},
+{
+"id": "eagle-dots-20",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 20,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "perched",
+"file": "eagle/eagle-dots-20.txt",
+"credit": "John James Audubon, “Washington Sea Eagle”, 1836–1839 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_-_Washington_Sea_Eagle_-_Google_Art_Project.jpg"
+},
+{
+"id": "eagle-dots-32",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 32,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "perched",
+"file": "eagle/eagle-dots-32.txt",
+"credit": "John James Audubon, “Washington Sea Eagle”, 1836–1839 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_-_Washington_Sea_Eagle_-_Google_Art_Project.jpg"
+},
+{
+"id": "eagle-dots-53",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 53,
+"height": 38,
+"plain": false,
+"ink": true,
+"about": "perched",
+"file": "eagle/eagle-dots-53.txt",
+"credit": "John James Audubon, “Washington Sea Eagle”, 1836–1839 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_-_Washington_Sea_Eagle_-_Google_Art_Project.jpg"
+},
+{
+"id": "eagle-letters-56",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "letters",
+"width": 56,
+"height": 42,
+"plain": true,
+"ink": true,
+"about": "perched",
+"file": "eagle/eagle-letters-56.txt",
+"credit": "John James Audubon, “Washington Sea Eagle”, 1836–1839 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_-_Washington_Sea_Eagle_-_Google_Art_Project.jpg"
+},
+{
+"id": "eagle-2-dots-27",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 27,
+"height": 12,
+"plain": false,
+"ink": true,
+"about": "wings up",
+"file": "eagle/eagle-2-dots-27.txt",
+"credit": "Francis Barlow, “An eagle carrying off an owlet. Engraving by F. Place, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/hbug84rp/images?id=v42e4wb8"
+},
+{
+"id": "eagle-2-dots-46",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 46,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "wings up",
+"file": "eagle/eagle-2-dots-46.txt",
+"credit": "Francis Barlow, “An eagle carrying off an owlet. Engraving by F. Place, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/hbug84rp/images?id=v42e4wb8"
+},
+{
+"id": "eagle-2-dots-73",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "dots",
+"width": 73,
+"height": 31,
+"plain": false,
+"ink": true,
+"about": "wings up",
+"file": "eagle/eagle-2-dots-73.txt",
+"credit": "Francis Barlow, “An eagle carrying off an owlet. Engraving by F. Place, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/hbug84rp/images?id=v42e4wb8"
+},
+{
+"id": "eagle-2-letters-73",
+"subject": "eagle",
+"also": [
+"hawk",
+"falcon",
+"bird"
+],
+"tags": [
+"animal",
+"bird"
+],
+"style": "letters",
+"width": 73,
+"height": 31,
+"plain": true,
+"ink": true,
+"about": "wings up",
+"file": "eagle/eagle-2-letters-73.txt",
+"credit": "Francis Barlow, “An eagle carrying off an owlet. Engraving by F. Place, ca. 1690, after F. Barlow” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/hbug84rp/images?id=v42e4wb8"
+},
+{
+"id": "earth-dots-28",
+"subject": "earth",
+"also": [
+"globe",
+"world",
+"planet"
+],
+"tags": [
+"space",
+"planet",
+"web"
+],
+"style": "dots",
+"width": 28,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "the Americas",
+"file": "earth/earth-dots-28.txt",
+"credit": "“Earth”, 2012 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA18033"
+},
+{
+"id": "earth-dots-48",
+"subject": "earth",
+"also": [
+"globe",
+"world",
+"planet"
+],
+"tags": [
+"space",
+"planet",
+"web"
+],
+"style": "dots",
+"width": 48,
+"height": 23,
+"plain": false,
+"ink": false,
+"about": "the Americas",
+"file": "earth/earth-dots-48.txt",
+"credit": "“Earth”, 2012 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA18033"
+},
+{
+"id": "earth-dots-78",
+"subject": "earth",
+"also": [
+"globe",
+"world",
+"planet"
+],
+"tags": [
+"space",
+"planet",
+"web"
+],
+"style": "dots",
+"width": 78,
+"height": 36,
+"plain": false,
+"ink": false,
+"about": "the Americas",
+"file": "earth/earth-dots-78.txt",
+"credit": "“Earth”, 2012 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA18033"
+},
+{
+"id": "earth-2-dots-28",
+"subject": "earth",
+"also": [
+"earthrise",
+"planet"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 28,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "half in shadow",
+"file": "earth/earth-2-dots-28.txt",
+"credit": "“Earth in View”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e023506"
+},
+{
+"id": "earth-2-dots-48",
+"subject": "earth",
+"also": [
+"earthrise",
+"planet"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 48,
+"height": 20,
+"plain": false,
+"ink": false,
+"about": "half in shadow",
+"file": "earth/earth-2-dots-48.txt",
+"credit": "“Earth in View”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e023506"
+},
+{
+"id": "earth-2-dots-77",
+"subject": "earth",
+"also": [
+"earthrise",
+"planet"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 77,
+"height": 30,
+"plain": false,
+"ink": false,
+"about": "half in shadow",
+"file": "earth/earth-2-dots-77.txt",
+"credit": "“Earth in View”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e023506"
+},
+{
+"id": "earth-2-letters-75",
+"subject": "earth",
+"also": [
+"earthrise",
+"planet"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "letters",
+"width": 75,
+"height": 30,
+"plain": true,
+"ink": false,
+"about": "half in shadow",
+"file": "earth/earth-2-letters-75.txt",
+"credit": "“Earth in View”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e023506"
+},
+{
+"id": "elephant-dots-29",
+"subject": "elephant",
+"also": [
+"mastodon",
+"postgres",
+"postgresql"
+],
+"tags": [
+"animal",
+"strong",
+"memory",
+"php",
+"hadoop"
+],
+"style": "dots",
+"width": 29,
+"height": 12,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "elephant/elephant-dots-29.txt",
+"credit": "“Zoological Society of London: an elephant. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/fpdjvugn/images?id=b2a6keg8"
+},
+{
+"id": "elephant-dots-49",
+"subject": "elephant",
+"also": [
+"mastodon",
+"postgres",
+"postgresql"
+],
+"tags": [
+"animal",
+"strong",
+"memory",
+"php",
+"hadoop"
+],
+"style": "dots",
+"width": 49,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "elephant/elephant-dots-49.txt",
+"credit": "“Zoological Society of London: an elephant. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/fpdjvugn/images?id=b2a6keg8"
+},
+{
+"id": "elephant-dots-78",
+"subject": "elephant",
+"also": [
+"mastodon",
+"postgres",
+"postgresql"
+],
+"tags": [
+"animal",
+"strong",
+"memory",
+"php",
+"hadoop"
+],
+"style": "dots",
+"width": 78,
+"height": 31,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "elephant/elephant-dots-78.txt",
+"credit": "“Zoological Society of London: an elephant. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/fpdjvugn/images?id=b2a6keg8"
+},
+{
+"id": "elephant-letters-77",
+"subject": "elephant",
+"also": [
+"mastodon",
+"postgres",
+"postgresql"
+],
+"tags": [
+"animal",
+"strong",
+"memory",
+"php",
+"hadoop"
+],
+"style": "letters",
+"width": 77,
+"height": 31,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "elephant/elephant-letters-77.txt",
+"credit": "“Zoological Society of London: an elephant. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/fpdjvugn/images?id=b2a6keg8"
+},
+{
+"id": "elephant-2-dots-30",
+"subject": "elephant",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"history"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "with a howdah, after Schongauer",
+"file": "elephant/elephant-2-dots-30.txt",
+"credit": "Martin Schongauer, “The Elephant”, 1470–1491 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/336141"
+},
+{
+"id": "elephant-2-dots-50",
+"subject": "elephant",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"history"
+],
+"style": "dots",
+"width": 50,
+"height": 19,
+"plain": false,
+"ink": false,
+"about": "with a howdah, after Schongauer",
+"file": "elephant/elephant-2-dots-50.txt",
+"credit": "Martin Schongauer, “The Elephant”, 1470–1491 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/336141"
+},
+{
+"id": "elephant-2-dots-78",
+"subject": "elephant",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"history"
+],
+"style": "dots",
+"width": 78,
+"height": 30,
+"plain": false,
+"ink": false,
+"about": "with a howdah, after Schongauer",
+"file": "elephant/elephant-2-dots-78.txt",
+"credit": "Martin Schongauer, “The Elephant”, 1470–1491 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/336141"
+},
+{
+"id": "fish-dots-29",
+"subject": "fish",
+"also": [],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 29,
+"height": 5,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "fish/fish-dots-29.txt",
+"credit": "“A mottled fish. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/mucqthv2/images?id=xj6vfnu7"
+},
+{
+"id": "fish-dots-48",
+"subject": "fish",
+"also": [],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 48,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "fish/fish-dots-48.txt",
+"credit": "“A mottled fish. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/mucqthv2/images?id=xj6vfnu7"
+},
+{
+"id": "fish-dots-78",
+"subject": "fish",
+"also": [],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 78,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "fish/fish-dots-78.txt",
+"credit": "“A mottled fish. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/mucqthv2/images?id=xj6vfnu7"
+},
+{
+"id": "fish-letters-76",
+"subject": "fish",
+"also": [],
+"tags": [
+"animal",
+"sea"
+],
+"style": "letters",
+"width": 76,
+"height": 14,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "fish/fish-letters-76.txt",
+"credit": "“A mottled fish. Coloured etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/mucqthv2/images?id=xj6vfnu7"
+},
+{
+"id": "fox-dots-28",
+"subject": "fox",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"firefox",
+"clever"
+],
+"style": "dots",
+"width": 28,
+"height": 9,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "fox/fox-dots-28.txt",
+"credit": "Bruno Liljefors, “Fox in a Winter Landscape”, 1915 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Fox_in_winter_landscape_1915.jpg"
+},
+{
+"id": "fox-dots-48",
+"subject": "fox",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"firefox",
+"clever"
+],
+"style": "dots",
+"width": 48,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "fox/fox-dots-48.txt",
+"credit": "Bruno Liljefors, “Fox in a Winter Landscape”, 1915 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Fox_in_winter_landscape_1915.jpg"
+},
+{
+"id": "fox-dots-76",
+"subject": "fox",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"firefox",
+"clever"
+],
+"style": "dots",
+"width": 76,
+"height": 22,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "fox/fox-dots-76.txt",
+"credit": "Bruno Liljefors, “Fox in a Winter Landscape”, 1915 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Fox_in_winter_landscape_1915.jpg"
+},
+{
+"id": "fox-letters-74",
+"subject": "fox",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"firefox",
+"clever"
+],
+"style": "letters",
+"width": 74,
+"height": 22,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "fox/fox-letters-74.txt",
+"credit": "Bruno Liljefors, “Fox in a Winter Landscape”, 1915 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Fox_in_winter_landscape_1915.jpg"
+},
+{
+"id": "frog-dots-30",
+"subject": "frog",
+"also": [
+"toad"
+],
+"tags": [
+"animal",
+"pond"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": false,
+"about": "bullfrog, swimming",
+"file": "frog/frog-dots-30.txt",
+"credit": "James Heath, “A bull frog. Coloured etching by J. Heath, 1802” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zjhtrdjh/images?id=xn9jjhd2"
+},
+{
+"id": "frog-dots-50",
+"subject": "frog",
+"also": [
+"toad"
+],
+"tags": [
+"animal",
+"pond"
+],
+"style": "dots",
+"width": 50,
+"height": 16,
+"plain": false,
+"ink": false,
+"about": "bullfrog, swimming",
+"file": "frog/frog-dots-50.txt",
+"credit": "James Heath, “A bull frog. Coloured etching by J. Heath, 1802” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zjhtrdjh/images?id=xn9jjhd2"
+},
+{
+"id": "frog-dots-79",
+"subject": "frog",
+"also": [
+"toad"
+],
+"tags": [
+"animal",
+"pond"
+],
+"style": "dots",
+"width": 79,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "bullfrog, swimming",
+"file": "frog/frog-dots-79.txt",
+"credit": "James Heath, “A bull frog. Coloured etching by J. Heath, 1802” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zjhtrdjh/images?id=xn9jjhd2"
+},
+{
+"id": "frog-letters-78",
+"subject": "frog",
+"also": [
+"toad"
+],
+"tags": [
+"animal",
+"pond"
+],
+"style": "letters",
+"width": 78,
+"height": 25,
+"plain": true,
+"ink": false,
+"about": "bullfrog, swimming",
+"file": "frog/frog-letters-78.txt",
+"credit": "James Heath, “A bull frog. Coloured etching by J. Heath, 1802” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/zjhtrdjh/images?id=xn9jjhd2"
+},
+{
+"id": "giraffe-dots-24",
+"subject": "giraffe",
+"also": [],
+"tags": [
+"animal",
+"tall"
+],
+"style": "dots",
+"width": 24,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "giraffe/giraffe-dots-24.txt",
+"credit": "Peter Mazell, “A giraffe. Etching by P. Mazell” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/uhnfqv87/images?id=g4y626dk"
+},
+{
+"id": "giraffe-dots-41",
+"subject": "giraffe",
+"also": [],
+"tags": [
+"animal",
+"tall"
+],
+"style": "dots",
+"width": 41,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "giraffe/giraffe-dots-41.txt",
+"credit": "Peter Mazell, “A giraffe. Etching by P. Mazell” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/uhnfqv87/images?id=g4y626dk"
+},
+{
+"id": "giraffe-dots-63",
+"subject": "giraffe",
+"also": [],
+"tags": [
+"animal",
+"tall"
+],
+"style": "dots",
+"width": 63,
+"height": 40,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "giraffe/giraffe-dots-63.txt",
+"credit": "Peter Mazell, “A giraffe. Etching by P. Mazell” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/uhnfqv87/images?id=g4y626dk"
+},
+{
+"id": "giraffe-letters-66",
+"subject": "giraffe",
+"also": [],
+"tags": [
+"animal",
+"tall"
+],
+"style": "letters",
+"width": 66,
+"height": 42,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "giraffe/giraffe-letters-66.txt",
+"credit": "Peter Mazell, “A giraffe. Etching by P. Mazell” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/uhnfqv87/images?id=g4y626dk"
+},
+{
+"id": "goat-dots-29",
+"subject": "goat",
+"also": [],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 29,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "goat/goat-dots-29.txt",
+"credit": "Johann Christian Reinhart, “Standing Goat, from Die Zweite Thierfolge”, 1800 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/129574"
+},
+{
+"id": "goat-dots-49",
+"subject": "goat",
+"also": [],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 49,
+"height": 24,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "goat/goat-dots-49.txt",
+"credit": "Johann Christian Reinhart, “Standing Goat, from Die Zweite Thierfolge”, 1800 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/129574"
+},
+{
+"id": "goat-dots-78",
+"subject": "goat",
+"also": [],
+"tags": [
+"animal",
+"farm"
+],
+"style": "dots",
+"width": 78,
+"height": 38,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "goat/goat-dots-78.txt",
+"credit": "Johann Christian Reinhart, “Standing Goat, from Die Zweite Thierfolge”, 1800 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/129574"
+},
+{
+"id": "goat-letters-76",
+"subject": "goat",
+"also": [],
+"tags": [
+"animal",
+"farm"
+],
+"style": "letters",
+"width": 76,
+"height": 38,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "goat/goat-letters-76.txt",
+"credit": "Johann Christian Reinhart, “Standing Goat, from Die Zweite Thierfolge”, 1800 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/129574"
+},
+{
+"id": "gorilla-dots-32",
+"subject": "gorilla",
+"also": [
+"ape",
+"monkey"
+],
+"tags": [
+"animal",
+"strong"
+],
+"style": "dots",
+"width": 32,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "gorilla/gorilla-dots-32.txt",
+"credit": "Allen & Ginter, “Gorilla, from the Wild Animals of the World series (N25) for Allen & Ginter Cigarettes”, 1888 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/409848"
+},
+{
+"id": "gorilla-dots-52",
+"subject": "gorilla",
+"also": [
+"ape",
+"monkey"
+],
+"tags": [
+"animal",
+"strong"
+],
+"style": "dots",
+"width": 52,
+"height": 40,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "gorilla/gorilla-dots-52.txt",
+"credit": "Allen & Ginter, “Gorilla, from the Wild Animals of the World series (N25) for Allen & Ginter Cigarettes”, 1888 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/409848"
+},
+{
+"id": "griffin-dots-30",
+"subject": "griffin",
+"also": [
+"gryphon"
+],
+"tags": [
+"myth",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 30,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "griffin/griffin-dots-30.txt",
+"credit": "Martin Schongauer, “The Griffin”, c. 1480 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Martin_Schongauer,_The_Griffin,_c._1480-1490,_NGA_39913.jpg"
+},
+{
+"id": "griffin-dots-48",
+"subject": "griffin",
+"also": [
+"gryphon"
+],
+"tags": [
+"myth",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 48,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "griffin/griffin-dots-48.txt",
+"credit": "Martin Schongauer, “The Griffin”, c. 1480 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Martin_Schongauer,_The_Griffin,_c._1480-1490,_NGA_39913.jpg"
+},
+{
+"id": "griffin-dots-78",
+"subject": "griffin",
+"also": [
+"gryphon"
+],
+"tags": [
+"myth",
+"monster",
+"fantasy"
+],
+"style": "dots",
+"width": 78,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "griffin/griffin-dots-78.txt",
+"credit": "Martin Schongauer, “The Griffin”, c. 1480 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Martin_Schongauer,_The_Griffin,_c._1480-1490,_NGA_39913.jpg"
+},
+{
+"id": "hippo-dots-30",
+"subject": "hippo",
+"also": [
+"hippopotamus"
+],
+"tags": [
+"animal",
+"river"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "hippo/hippo-dots-30.txt",
+"credit": "Lüdecke, F., “A hippopotamus. Reproduction of an etching by F. Lüdecke” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/rduxm24m/images?id=uh7bpcjk"
+},
+{
+"id": "hippo-dots-50",
+"subject": "hippo",
+"also": [
+"hippopotamus"
+],
+"tags": [
+"animal",
+"river"
+],
+"style": "dots",
+"width": 50,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "hippo/hippo-dots-50.txt",
+"credit": "Lüdecke, F., “A hippopotamus. Reproduction of an etching by F. Lüdecke” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/rduxm24m/images?id=uh7bpcjk"
+},
+{
+"id": "hippo-dots-79",
+"subject": "hippo",
+"also": [
+"hippopotamus"
+],
+"tags": [
+"animal",
+"river"
+],
+"style": "dots",
+"width": 79,
+"height": 20,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "hippo/hippo-dots-79.txt",
+"credit": "Lüdecke, F., “A hippopotamus. Reproduction of an etching by F. Lüdecke” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/rduxm24m/images?id=uh7bpcjk"
+},
+{
+"id": "hippo-letters-77",
+"subject": "hippo",
+"also": [
+"hippopotamus"
+],
+"tags": [
+"animal",
+"river"
+],
+"style": "letters",
+"width": 77,
+"height": 20,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "hippo/hippo-letters-77.txt",
+"credit": "Lüdecke, F., “A hippopotamus. Reproduction of an etching by F. Lüdecke” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/rduxm24m/images?id=uh7bpcjk"
+},
+{
+"id": "horse-dots-30",
+"subject": "horse",
+"also": [
+"pony",
+"stallion"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 30,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "horse/horse-dots-30.txt",
+"credit": "“A horse. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/erek6bv5/images?id=e43n5dxd"
+},
+{
+"id": "horse-dots-48",
+"subject": "horse",
+"also": [
+"pony",
+"stallion"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 48,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "horse/horse-dots-48.txt",
+"credit": "“A horse. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/erek6bv5/images?id=e43n5dxd"
+},
+{
+"id": "horse-dots-78",
+"subject": "horse",
+"also": [
+"pony",
+"stallion"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 78,
+"height": 35,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "horse/horse-dots-78.txt",
+"credit": "“A horse. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/erek6bv5/images?id=e43n5dxd"
+},
+{
+"id": "horse-letters-76",
+"subject": "horse",
+"also": [
+"pony",
+"stallion"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "letters",
+"width": 76,
+"height": 35,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "horse/horse-letters-76.txt",
+"credit": "“A horse. Coloured wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/erek6bv5/images?id=e43n5dxd"
+},
+{
+"id": "telescope-dots-48",
+"subject": "telescope",
+"also": [
+"hubble",
+"satellite",
+"space telescope"
+],
+"tags": [
+"space",
+"nasa",
+"observe"
+],
+"style": "dots",
+"width": 48,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "telescope/telescope-dots-48.txt",
+"credit": "“History of Hubble Space Telescope (HST)”, 1986 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8664956"
+},
+{
+"id": "telescope-dots-78",
+"subject": "telescope",
+"also": [
+"hubble",
+"satellite",
+"space telescope"
+],
+"tags": [
+"space",
+"nasa",
+"observe"
+],
+"style": "dots",
+"width": 78,
+"height": 28,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "telescope/telescope-dots-78.txt",
+"credit": "“History of Hubble Space Telescope (HST)”, 1986 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8664956"
+},
+{
+"id": "kangaroo-dots-28",
+"subject": "kangaroo",
+"also": [],
+"tags": [
+"animal",
+"jump",
+"australia"
+],
+"style": "dots",
+"width": 28,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "kangaroo/kangaroo-dots-28.txt",
+"credit": "“A kangaroo. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jg8fafys/images?id=mmkm224z"
+},
+{
+"id": "kangaroo-dots-48",
+"subject": "kangaroo",
+"also": [],
+"tags": [
+"animal",
+"jump",
+"australia"
+],
+"style": "dots",
+"width": 48,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "kangaroo/kangaroo-dots-48.txt",
+"credit": "“A kangaroo. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jg8fafys/images?id=mmkm224z"
+},
+{
+"id": "kangaroo-dots-78",
+"subject": "kangaroo",
+"also": [],
+"tags": [
+"animal",
+"jump",
+"australia"
+],
+"style": "dots",
+"width": 78,
+"height": 32,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "kangaroo/kangaroo-dots-78.txt",
+"credit": "“A kangaroo. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jg8fafys/images?id=mmkm224z"
+},
+{
+"id": "kangaroo-letters-74",
+"subject": "kangaroo",
+"also": [],
+"tags": [
+"animal",
+"jump",
+"australia"
+],
+"style": "letters",
+"width": 74,
+"height": 32,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "kangaroo/kangaroo-letters-74.txt",
+"credit": "“A kangaroo. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jg8fafys/images?id=mmkm224z"
+},
+{
+"id": "lighthouse-dots-6",
+"subject": "lighthouse",
+"also": [
+"beacon"
+],
+"tags": [
+"sea",
+"light",
+"guide"
+],
+"style": "dots",
+"width": 6,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "lighthouse/lighthouse-dots-6.txt",
+"credit": "attributed to Vilhelm Melbye, “Shipping off the Eddystone Lighthouse” (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Vilhelm_Melbye_(attrib.)_-_Shipping_off_the_Eddystone_Lighthouse.jpg"
+},
+{
+"id": "lighthouse-dots-12",
+"subject": "lighthouse",
+"also": [
+"beacon"
+],
+"tags": [
+"sea",
+"light",
+"guide"
+],
+"style": "dots",
+"width": 12,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "lighthouse/lighthouse-dots-12.txt",
+"credit": "attributed to Vilhelm Melbye, “Shipping off the Eddystone Lighthouse” (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Vilhelm_Melbye_(attrib.)_-_Shipping_off_the_Eddystone_Lighthouse.jpg"
+},
+{
+"id": "lighthouse-dots-18",
+"subject": "lighthouse",
+"also": [
+"beacon"
+],
+"tags": [
+"sea",
+"light",
+"guide"
+],
+"style": "dots",
+"width": 18,
+"height": 38,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "lighthouse/lighthouse-dots-18.txt",
+"credit": "attributed to Vilhelm Melbye, “Shipping off the Eddystone Lighthouse” (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Vilhelm_Melbye_(attrib.)_-_Shipping_off_the_Eddystone_Lighthouse.jpg"
+},
+{
+"id": "lion-dots-27",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 27,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "face",
+"file": "lion/lion-dots-27.txt",
+"credit": "Rosa Bonheur, “Portrait of a Lion”, 1879 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg"
+},
+{
+"id": "lion-dots-45",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 45,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "face",
+"file": "lion/lion-dots-45.txt",
+"credit": "Rosa Bonheur, “Portrait of a Lion”, 1879 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg"
+},
+{
+"id": "lion-dots-74",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 74,
+"height": 40,
+"plain": false,
+"ink": false,
+"about": "face",
+"file": "lion/lion-dots-74.txt",
+"credit": "Rosa Bonheur, “Portrait of a Lion”, 1879 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg"
+},
+{
+"id": "lion-2-dots-30",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 30,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "standing, from behind",
+"file": "lion/lion-2-dots-30.txt",
+"credit": "Rosa Bonheur, “Lion (The look out)”, 19th century (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Lion_(The_look_out).jpg"
+},
+{
+"id": "lion-2-dots-48",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 48,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "standing, from behind",
+"file": "lion/lion-2-dots-48.txt",
+"credit": "Rosa Bonheur, “Lion (The look out)”, 19th century (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Lion_(The_look_out).jpg"
+},
+{
+"id": "lion-2-dots-77",
+"subject": "lion",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"king"
+],
+"style": "dots",
+"width": 77,
+"height": 37,
+"plain": false,
+"ink": false,
+"about": "standing, from behind",
+"file": "lion/lion-2-dots-77.txt",
+"credit": "Rosa Bonheur, “Lion (The look out)”, 19th century (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Lion_(The_look_out).jpg"
+},
+{
+"id": "llama-dots-28",
+"subject": "llama",
+"also": [
+"alpaca",
+"ollama"
+],
+"tags": [
+"animal",
+"ai"
+],
+"style": "dots",
+"width": 28,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "llama/llama-dots-28.txt",
+"credit": "Jean-Baptiste Huet, “A llama. Stipple engraving by Huet, the younger, after Huet, the elder” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/w7kpxqdr/images?id=uy7fkrg6"
+},
+{
+"id": "llama-dots-48",
+"subject": "llama",
+"also": [
+"alpaca",
+"ollama"
+],
+"tags": [
+"animal",
+"ai"
+],
+"style": "dots",
+"width": 48,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "llama/llama-dots-48.txt",
+"credit": "Jean-Baptiste Huet, “A llama. Stipple engraving by Huet, the younger, after Huet, the elder” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/w7kpxqdr/images?id=uy7fkrg6"
+},
+{
+"id": "llama-dots-76",
+"subject": "llama",
+"also": [
+"alpaca",
+"ollama"
+],
+"tags": [
+"animal",
+"ai"
+],
+"style": "dots",
+"width": 76,
+"height": 39,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "llama/llama-dots-76.txt",
+"credit": "Jean-Baptiste Huet, “A llama. Stipple engraving by Huet, the younger, after Huet, the elder” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/w7kpxqdr/images?id=uy7fkrg6"
+},
+{
+"id": "llama-letters-74",
+"subject": "llama",
+"also": [
+"alpaca",
+"ollama"
+],
+"tags": [
+"animal",
+"ai"
+],
+"style": "letters",
+"width": 74,
+"height": 38,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "llama/llama-letters-74.txt",
+"credit": "Jean-Baptiste Huet, “A llama. Stipple engraving by Huet, the younger, after Huet, the elder” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/w7kpxqdr/images?id=uy7fkrg6"
+},
+{
+"id": "padlock-dots-30",
+"subject": "padlock",
+"also": [
+"lock",
+"key",
+"security"
+],
+"tags": [
+"security",
+"safe",
+"secret"
+],
+"style": "dots",
+"width": 30,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "cut open, with its key",
+"file": "padlock/padlock-dots-30.txt",
+"credit": "“Technology: a Russian padlock and key. Wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8yb9bt9/images?id=bdzutgzb"
+},
+{
+"id": "padlock-dots-49",
+"subject": "padlock",
+"also": [
+"lock",
+"key",
+"security"
+],
+"tags": [
+"security",
+"safe",
+"secret"
+],
+"style": "dots",
+"width": 49,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "cut open, with its key",
+"file": "padlock/padlock-dots-49.txt",
+"credit": "“Technology: a Russian padlock and key. Wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8yb9bt9/images?id=bdzutgzb"
+},
+{
+"id": "padlock-dots-78",
+"subject": "padlock",
+"also": [
+"lock",
+"key",
+"security"
+],
+"tags": [
+"security",
+"safe",
+"secret"
+],
+"style": "dots",
+"width": 78,
+"height": 34,
+"plain": false,
+"ink": true,
+"about": "cut open, with its key",
+"file": "padlock/padlock-dots-78.txt",
+"credit": "“Technology: a Russian padlock and key. Wood engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8yb9bt9/images?id=bdzutgzb"
+},
+{
+"id": "medusa-dots-50",
+"subject": "medusa",
+"also": [
+"gorgon"
+],
+"tags": [
+"myth",
+"monster",
+"snakes"
+],
+"style": "dots",
+"width": 50,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "after Caravaggio",
+"file": "medusa/medusa-dots-50.txt",
+"credit": "Caravaggio, “Medusa”, 1597–1598 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg"
+},
+{
+"id": "medusa-dots-80",
+"subject": "medusa",
+"also": [
+"gorgon"
+],
+"tags": [
+"myth",
+"monster",
+"snakes"
+],
+"style": "dots",
+"width": 80,
+"height": 38,
+"plain": false,
+"ink": false,
+"about": "after Caravaggio",
+"file": "medusa/medusa-dots-80.txt",
+"credit": "Caravaggio, “Medusa”, 1597–1598 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg"
+},
+{
+"id": "moon-dots-28",
+"subject": "moon",
+"also": [
+"crescent",
+"crescent moon"
+],
+"tags": [
+"space",
+"night"
+],
+"style": "dots",
+"width": 28,
+"height": 8,
+"plain": false,
+"ink": false,
+"about": "crescent",
+"file": "moon/moon-dots-28.txt",
+"credit": "“Crescent Moon Ahead of Flyby”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e019570"
+},
+{
+"id": "moon-dots-48",
+"subject": "moon",
+"also": [
+"crescent",
+"crescent moon"
+],
+"tags": [
+"space",
+"night"
+],
+"style": "dots",
+"width": 48,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "crescent",
+"file": "moon/moon-dots-48.txt",
+"credit": "“Crescent Moon Ahead of Flyby”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e019570"
+},
+{
+"id": "moon-dots-76",
+"subject": "moon",
+"also": [
+"crescent",
+"crescent moon"
+],
+"tags": [
+"space",
+"night"
+],
+"style": "dots",
+"width": 76,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "crescent",
+"file": "moon/moon-dots-76.txt",
+"credit": "“Crescent Moon Ahead of Flyby”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e019570"
+},
+{
+"id": "moon-letters-74",
+"subject": "moon",
+"also": [
+"crescent",
+"crescent moon"
+],
+"tags": [
+"space",
+"night"
+],
+"style": "letters",
+"width": 74,
+"height": 21,
+"plain": true,
+"ink": false,
+"about": "crescent",
+"file": "moon/moon-letters-74.txt",
+"credit": "“Crescent Moon Ahead of Flyby”, 2026 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/art002e019570"
+},
+{
+"id": "motorcycle-dots-30",
+"subject": "motorcycle",
+"also": [
+"motorbike",
+"bike"
+],
+"tags": [
+"vehicle",
+"fast"
+],
+"style": "dots",
+"width": 30,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "motorcycle/motorcycle-dots-30.txt",
+"credit": "Ministry of Information Photo Division Photographer, “Mr W A J Dearn, a motorcycle messenger attached to Wood Green Post Office, 1941. D5245”, 1941 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mr_W_A_J_Dearn,_a_motorcycle_messenger_attached_to_Wood_Green_Post_Office,_1941._D5245.jpg"
+},
+{
+"id": "motorcycle-dots-48",
+"subject": "motorcycle",
+"also": [
+"motorbike",
+"bike"
+],
+"tags": [
+"vehicle",
+"fast"
+],
+"style": "dots",
+"width": 48,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "motorcycle/motorcycle-dots-48.txt",
+"credit": "Ministry of Information Photo Division Photographer, “Mr W A J Dearn, a motorcycle messenger attached to Wood Green Post Office, 1941. D5245”, 1941 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mr_W_A_J_Dearn,_a_motorcycle_messenger_attached_to_Wood_Green_Post_Office,_1941._D5245.jpg"
+},
+{
+"id": "motorcycle-dots-77",
+"subject": "motorcycle",
+"also": [
+"motorbike",
+"bike"
+],
+"tags": [
+"vehicle",
+"fast"
+],
+"style": "dots",
+"width": 77,
+"height": 35,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "motorcycle/motorcycle-dots-77.txt",
+"credit": "Ministry of Information Photo Division Photographer, “Mr W A J Dearn, a motorcycle messenger attached to Wood Green Post Office, 1941. D5245”, 1941 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mr_W_A_J_Dearn,_a_motorcycle_messenger_attached_to_Wood_Green_Post_Office,_1941._D5245.jpg"
+},
+{
+"id": "motorcycle-letters-76",
+"subject": "motorcycle",
+"also": [
+"motorbike",
+"bike"
+],
+"tags": [
+"vehicle",
+"fast"
+],
+"style": "letters",
+"width": 76,
+"height": 35,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "motorcycle/motorcycle-letters-76.txt",
+"credit": "Ministry of Information Photo Division Photographer, “Mr W A J Dearn, a motorcycle messenger attached to Wood Green Post Office, 1941. D5245”, 1941 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mr_W_A_J_Dearn,_a_motorcycle_messenger_attached_to_Wood_Green_Post_Office,_1941._D5245.jpg"
+},
+{
+"id": "mountain-dots-30",
+"subject": "mountain",
+"also": [
+"matterhorn",
+"peak",
+"summit"
+],
+"tags": [
+"nature",
+"climb"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "the Matterhorn",
+"file": "mountain/mountain-dots-30.txt",
+"credit": "Janus la Cour, “Matterhorn i solskin. 1874”, 1874 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Janus_la_Cour,_Matterhorn_i_solskin._1874.,_1874.png"
+},
+{
+"id": "mountain-dots-49",
+"subject": "mountain",
+"also": [
+"matterhorn",
+"peak",
+"summit"
+],
+"tags": [
+"nature",
+"climb"
+],
+"style": "dots",
+"width": 49,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "the Matterhorn",
+"file": "mountain/mountain-dots-49.txt",
+"credit": "Janus la Cour, “Matterhorn i solskin. 1874”, 1874 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Janus_la_Cour,_Matterhorn_i_solskin._1874.,_1874.png"
+},
+{
+"id": "mountain-dots-78",
+"subject": "mountain",
+"also": [
+"matterhorn",
+"peak",
+"summit"
+],
+"tags": [
+"nature",
+"climb"
+],
+"style": "dots",
+"width": 78,
+"height": 28,
+"plain": false,
+"ink": false,
+"about": "the Matterhorn",
+"file": "mountain/mountain-dots-78.txt",
+"credit": "Janus la Cour, “Matterhorn i solskin. 1874”, 1874 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Janus_la_Cour,_Matterhorn_i_solskin._1874.,_1874.png"
+},
+{
+"id": "mountain-letters-76",
+"subject": "mountain",
+"also": [
+"matterhorn",
+"peak",
+"summit"
+],
+"tags": [
+"nature",
+"climb"
+],
+"style": "letters",
+"width": 76,
+"height": 28,
+"plain": true,
+"ink": false,
+"about": "the Matterhorn",
+"file": "mountain/mountain-letters-76.txt",
+"credit": "Janus la Cour, “Matterhorn i solskin. 1874”, 1874 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Janus_la_Cour,_Matterhorn_i_solskin._1874.,_1874.png"
+},
+{
+"id": "mushroom-dots-20",
+"subject": "mushroom",
+"also": [
+"toadstool",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 20,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "mushroom/mushroom-dots-20.txt",
+"credit": "Georg Wilhelm Baurenfeind, “Mushrooms”, 1751 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/1975.257"
+},
+{
+"id": "mushroom-dots-34",
+"subject": "mushroom",
+"also": [
+"toadstool",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 34,
+"height": 23,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "mushroom/mushroom-dots-34.txt",
+"credit": "Georg Wilhelm Baurenfeind, “Mushrooms”, 1751 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/1975.257"
+},
+{
+"id": "mushroom-dots-54",
+"subject": "mushroom",
+"also": [
+"toadstool",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 54,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "mushroom/mushroom-dots-54.txt",
+"credit": "Georg Wilhelm Baurenfeind, “Mushrooms”, 1751 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/1975.257"
+},
+{
+"id": "mushroom-letters-57",
+"subject": "mushroom",
+"also": [
+"toadstool",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "letters",
+"width": 57,
+"height": 41,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "mushroom/mushroom-letters-57.txt",
+"credit": "Georg Wilhelm Baurenfeind, “Mushrooms”, 1751 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/1975.257"
+},
+{
+"id": "mushroom-2-dots-30",
+"subject": "mushroom",
+"also": [
+"oyster mushroom",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": false,
+"about": "a cluster",
+"file": "mushroom/mushroom-2-dots-30.txt",
+"credit": "“Oyster mushrooms (Pleurotus ostreatus) growing on wood. Watercolour by G. Hardius, 1895” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wzgpy25x/images?id=t6fyj47j"
+},
+{
+"id": "mushroom-2-dots-49",
+"subject": "mushroom",
+"also": [
+"oyster mushroom",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 49,
+"height": 17,
+"plain": false,
+"ink": false,
+"about": "a cluster",
+"file": "mushroom/mushroom-2-dots-49.txt",
+"credit": "“Oyster mushrooms (Pleurotus ostreatus) growing on wood. Watercolour by G. Hardius, 1895” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wzgpy25x/images?id=t6fyj47j"
+},
+{
+"id": "mushroom-2-dots-79",
+"subject": "mushroom",
+"also": [
+"oyster mushroom",
+"fungus"
+],
+"tags": [
+"plant",
+"forest"
+],
+"style": "dots",
+"width": 79,
+"height": 27,
+"plain": false,
+"ink": false,
+"about": "a cluster",
+"file": "mushroom/mushroom-2-dots-79.txt",
+"credit": "“Oyster mushrooms (Pleurotus ostreatus) growing on wood. Watercolour by G. Hardius, 1895” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wzgpy25x/images?id=t6fyj47j"
+},
+{
+"id": "ostrich-dots-25",
+"subject": "ostrich",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"fast"
+],
+"style": "dots",
+"width": 25,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "ostrich/ostrich-dots-25.txt",
+"credit": "Stefano della Bella, “Ostriches fleeing from hounds and a huntsman on horseback. Etching with engraving by S. Della Bella” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sd8dnyeb/images?id=supzd3um"
+},
+{
+"id": "ostrich-dots-44",
+"subject": "ostrich",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"fast"
+],
+"style": "dots",
+"width": 44,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "ostrich/ostrich-dots-44.txt",
+"credit": "Stefano della Bella, “Ostriches fleeing from hounds and a huntsman on horseback. Etching with engraving by S. Della Bella” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sd8dnyeb/images?id=supzd3um"
+},
+{
+"id": "ostrich-dots-70",
+"subject": "ostrich",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"fast"
+],
+"style": "dots",
+"width": 70,
+"height": 39,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "ostrich/ostrich-dots-70.txt",
+"credit": "Stefano della Bella, “Ostriches fleeing from hounds and a huntsman on horseback. Etching with engraving by S. Della Bella” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sd8dnyeb/images?id=supzd3um"
+},
+{
+"id": "owl-dots-18",
+"subject": "owl",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 18,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "after George Edwards",
+"file": "owl/owl-dots-18.txt",
+"credit": "George Edwards, “A little owl sitting on the branch of a dead tree. Coloured etching by G. Edwards after himself” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/cse4yrg3/images?id=nz8upmju"
+},
+{
+"id": "owl-dots-29",
+"subject": "owl",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 29,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "after George Edwards",
+"file": "owl/owl-dots-29.txt",
+"credit": "George Edwards, “A little owl sitting on the branch of a dead tree. Coloured etching by G. Edwards after himself” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/cse4yrg3/images?id=nz8upmju"
+},
+{
+"id": "owl-dots-47",
+"subject": "owl",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 47,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "after George Edwards",
+"file": "owl/owl-dots-47.txt",
+"credit": "George Edwards, “A little owl sitting on the branch of a dead tree. Coloured etching by G. Edwards after himself” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/cse4yrg3/images?id=nz8upmju"
+},
+{
+"id": "owl-2-dots-30",
+"subject": "owl",
+"also": [
+"snowy owl"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 30,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "after Audubon",
+"file": "owl/owl-2-dots-30.txt",
+"credit": "Robert Havell after John James Audubon, “Snowy Owl”, 1831 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Snowy_Owl,_1831,_NGA_32262.jpg"
+},
+{
+"id": "owl-2-dots-50",
+"subject": "owl",
+"also": [
+"snowy owl"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 50,
+"height": 23,
+"plain": false,
+"ink": false,
+"about": "after Audubon",
+"file": "owl/owl-2-dots-50.txt",
+"credit": "Robert Havell after John James Audubon, “Snowy Owl”, 1831 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Snowy_Owl,_1831,_NGA_32262.jpg"
+},
+{
+"id": "owl-2-dots-79",
+"subject": "owl",
+"also": [
+"snowy owl"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"wise"
+],
+"style": "dots",
+"width": 79,
+"height": 37,
+"plain": false,
+"ink": false,
+"about": "after Audubon",
+"file": "owl/owl-2-dots-79.txt",
+"credit": "Robert Havell after John James Audubon, “Snowy Owl”, 1831 (Wikimedia Commons, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Snowy_Owl,_1831,_NGA_32262.jpg"
+},
+{
+"id": "penguin-dots-20",
+"subject": "penguin",
+"also": [
+"linux",
+"tux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 20,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "one",
+"file": "penguin/penguin-dots-20.txt",
+"credit": "Eastgate, active 1798., “A Patagonian penguin standing on a floe. Etching by Eastgate” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jx2pvs3h/images?id=vesf2ucz"
+},
+{
+"id": "penguin-dots-35",
+"subject": "penguin",
+"also": [
+"linux",
+"tux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 35,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "one",
+"file": "penguin/penguin-dots-35.txt",
+"credit": "Eastgate, active 1798., “A Patagonian penguin standing on a floe. Etching by Eastgate” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jx2pvs3h/images?id=vesf2ucz"
+},
+{
+"id": "penguin-dots-58",
+"subject": "penguin",
+"also": [
+"linux",
+"tux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 58,
+"height": 40,
+"plain": false,
+"ink": true,
+"about": "one",
+"file": "penguin/penguin-dots-58.txt",
+"credit": "Eastgate, active 1798., “A Patagonian penguin standing on a floe. Etching by Eastgate” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jx2pvs3h/images?id=vesf2ucz"
+},
+{
+"id": "penguin-letters-61",
+"subject": "penguin",
+"also": [
+"linux",
+"tux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "letters",
+"width": 61,
+"height": 43,
+"plain": true,
+"ink": true,
+"about": "one",
+"file": "penguin/penguin-letters-61.txt",
+"credit": "Eastgate, active 1798., “A Patagonian penguin standing on a floe. Etching by Eastgate” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jx2pvs3h/images?id=vesf2ucz"
+},
+{
+"id": "penguin-2-dots-30",
+"subject": "penguin",
+"also": [
+"penguins",
+"linux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 30,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "two",
+"file": "penguin/penguin-2-dots-30.txt",
+"credit": "George Edwards, “Left, the Patagonian penguin; right, the Magellanic penguin. Coloured etching by J. Pass after G. Edwards” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wk3xkpwp/images?id=ckw5mhw4"
+},
+{
+"id": "penguin-2-dots-48",
+"subject": "penguin",
+"also": [
+"penguins",
+"linux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 48,
+"height": 22,
+"plain": false,
+"ink": false,
+"about": "two",
+"file": "penguin/penguin-2-dots-48.txt",
+"credit": "George Edwards, “Left, the Patagonian penguin; right, the Magellanic penguin. Coloured etching by J. Pass after G. Edwards” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wk3xkpwp/images?id=ckw5mhw4"
+},
+{
+"id": "penguin-2-dots-77",
+"subject": "penguin",
+"also": [
+"penguins",
+"linux"
+],
+"tags": [
+"animal",
+"bird",
+"ice",
+"linux"
+],
+"style": "dots",
+"width": 77,
+"height": 36,
+"plain": false,
+"ink": false,
+"about": "two",
+"file": "penguin/penguin-2-dots-77.txt",
+"credit": "George Edwards, “Left, the Patagonian penguin; right, the Magellanic penguin. Coloured etching by J. Pass after G. Edwards” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/wk3xkpwp/images?id=ckw5mhw4"
+},
+{
+"id": "phoenix-dots-30",
+"subject": "phoenix",
+"also": [
+"firebird"
+],
+"tags": [
+"myth",
+"fire",
+"reborn",
+"elixir"
+],
+"style": "dots",
+"width": 30,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "phoenix/phoenix-dots-30.txt",
+"credit": "Friedrich Justin Bertuch, “Phoenix”, 1806 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Phoenix-Fabelwesen.jpg"
+},
+{
+"id": "phoenix-dots-48",
+"subject": "phoenix",
+"also": [
+"firebird"
+],
+"tags": [
+"myth",
+"fire",
+"reborn",
+"elixir"
+],
+"style": "dots",
+"width": 48,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "phoenix/phoenix-dots-48.txt",
+"credit": "Friedrich Justin Bertuch, “Phoenix”, 1806 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Phoenix-Fabelwesen.jpg"
+},
+{
+"id": "phoenix-dots-78",
+"subject": "phoenix",
+"also": [
+"firebird"
+],
+"tags": [
+"myth",
+"fire",
+"reborn",
+"elixir"
+],
+"style": "dots",
+"width": 78,
+"height": 36,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "phoenix/phoenix-dots-78.txt",
+"credit": "Friedrich Justin Bertuch, “Phoenix”, 1806 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Phoenix-Fabelwesen.jpg"
+},
+{
+"id": "rabbit-dots-30",
+"subject": "rabbit",
+"also": [
+"bunny",
+"hare"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "running",
+"file": "rabbit/rabbit-dots-30.txt",
+"credit": "“A rabbit. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bkhq6d46/images?id=zdusyzsh"
+},
+{
+"id": "rabbit-dots-49",
+"subject": "rabbit",
+"also": [
+"bunny",
+"hare"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 49,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "running",
+"file": "rabbit/rabbit-dots-49.txt",
+"credit": "“A rabbit. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bkhq6d46/images?id=zdusyzsh"
+},
+{
+"id": "rabbit-dots-78",
+"subject": "rabbit",
+"also": [
+"bunny",
+"hare"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "dots",
+"width": 78,
+"height": 21,
+"plain": false,
+"ink": true,
+"about": "running",
+"file": "rabbit/rabbit-dots-78.txt",
+"credit": "“A rabbit. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bkhq6d46/images?id=zdusyzsh"
+},
+{
+"id": "rabbit-letters-76",
+"subject": "rabbit",
+"also": [
+"bunny",
+"hare"
+],
+"tags": [
+"animal",
+"fast"
+],
+"style": "letters",
+"width": 76,
+"height": 21,
+"plain": true,
+"ink": true,
+"about": "running",
+"file": "rabbit/rabbit-letters-76.txt",
+"credit": "“A rabbit. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/bkhq6d46/images?id=zdusyzsh"
+},
+{
+"id": "raven-dots-30",
+"subject": "raven",
+"also": [
+"crow"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"poe"
+],
+"style": "dots",
+"width": 30,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "raven/raven-dots-30.txt",
+"credit": "Kawanabe Kyōsai 河鍋暁斎, “Crow on a Rock”, c. 1887 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/54627"
+},
+{
+"id": "raven-dots-50",
+"subject": "raven",
+"also": [
+"crow"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"poe"
+],
+"style": "dots",
+"width": 50,
+"height": 24,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "raven/raven-dots-50.txt",
+"credit": "Kawanabe Kyōsai 河鍋暁斎, “Crow on a Rock”, c. 1887 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/54627"
+},
+{
+"id": "raven-dots-79",
+"subject": "raven",
+"also": [
+"crow"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"poe"
+],
+"style": "dots",
+"width": 79,
+"height": 39,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "raven/raven-dots-79.txt",
+"credit": "Kawanabe Kyōsai 河鍋暁斎, “Crow on a Rock”, c. 1887 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/54627"
+},
+{
+"id": "raven-letters-77",
+"subject": "raven",
+"also": [
+"crow"
+],
+"tags": [
+"animal",
+"bird",
+"night",
+"poe"
+],
+"style": "letters",
+"width": 77,
+"height": 39,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "raven/raven-letters-77.txt",
+"credit": "Kawanabe Kyōsai 河鍋暁斎, “Crow on a Rock”, c. 1887 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/54627"
+},
+{
+"id": "rhino-dots-30",
+"subject": "rhino",
+"also": [
+"rhinoceros"
+],
+"tags": [
+"animal",
+"strong"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": true,
+"about": "after Dürer",
+"file": "rhino/rhino-dots-30.txt",
+"credit": "Albrecht Dürer, “Dürer's Rhinoceros”, 1512–1515 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg"
+},
+{
+"id": "rhino-dots-50",
+"subject": "rhino",
+"also": [
+"rhinoceros"
+],
+"tags": [
+"animal",
+"strong"
+],
+"style": "dots",
+"width": 50,
+"height": 16,
+"plain": false,
+"ink": true,
+"about": "after Dürer",
+"file": "rhino/rhino-dots-50.txt",
+"credit": "Albrecht Dürer, “Dürer's Rhinoceros”, 1512–1515 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg"
+},
+{
+"id": "rhino-dots-80",
+"subject": "rhino",
+"also": [
+"rhinoceros"
+],
+"tags": [
+"animal",
+"strong"
+],
+"style": "dots",
+"width": 80,
+"height": 26,
+"plain": false,
+"ink": true,
+"about": "after Dürer",
+"file": "rhino/rhino-dots-80.txt",
+"credit": "Albrecht Dürer, “Dürer's Rhinoceros”, 1512–1515 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg"
+},
+{
+"id": "rocket-dots-30",
+"subject": "rocket",
+"also": [
+"spaceship",
+"saturn v",
+"launch",
+"missile"
+],
+"tags": [
+"space",
+"fast",
+"launch",
+"deploy"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "Apollo 11 lifting off",
+"file": "rocket/rocket-dots-30.txt",
+"credit": "“Apollo Saturn V Launch” (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8909250"
+},
+{
+"id": "rocket-dots-48",
+"subject": "rocket",
+"also": [
+"spaceship",
+"saturn v",
+"launch",
+"missile"
+],
+"tags": [
+"space",
+"fast",
+"launch",
+"deploy"
+],
+"style": "dots",
+"width": 48,
+"height": 19,
+"plain": false,
+"ink": false,
+"about": "Apollo 11 lifting off",
+"file": "rocket/rocket-dots-48.txt",
+"credit": "“Apollo Saturn V Launch” (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8909250"
+},
+{
+"id": "rocket-dots-78",
+"subject": "rocket",
+"also": [
+"spaceship",
+"saturn v",
+"launch",
+"missile"
+],
+"tags": [
+"space",
+"fast",
+"launch",
+"deploy"
+],
+"style": "dots",
+"width": 78,
+"height": 30,
+"plain": false,
+"ink": false,
+"about": "Apollo 11 lifting off",
+"file": "rocket/rocket-dots-78.txt",
+"credit": "“Apollo Saturn V Launch” (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8909250"
+},
+{
+"id": "rocket-letters-76",
+"subject": "rocket",
+"also": [
+"spaceship",
+"saturn v",
+"launch",
+"missile"
+],
+"tags": [
+"space",
+"fast",
+"launch",
+"deploy"
+],
+"style": "letters",
+"width": 76,
+"height": 30,
+"plain": true,
+"ink": false,
+"about": "Apollo 11 lifting off",
+"file": "rocket/rocket-letters-76.txt",
+"credit": "“Apollo Saturn V Launch” (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8909250"
+},
+{
+"id": "samurai-dots-30",
+"subject": "samurai",
+"also": [
+"warrior",
+"shogun",
+"armor",
+"helmet",
+"ninja"
+],
+"tags": [
+"japan",
+"fight"
+],
+"style": "dots",
+"width": 30,
+"height": 12,
+"plain": false,
+"ink": false,
+"about": "armour and mask",
+"file": "samurai/samurai-dots-30.txt",
+"credit": "“Armor (Gusoku)”, late 18th-19th century (The Metropolitan Museum of Art, Gift of Bashford Dean, 1914, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Armor_(Gusoku)_MET_DP336907.jpg"
+},
+{
+"id": "samurai-dots-50",
+"subject": "samurai",
+"also": [
+"warrior",
+"shogun",
+"armor",
+"helmet",
+"ninja"
+],
+"tags": [
+"japan",
+"fight"
+],
+"style": "dots",
+"width": 50,
+"height": 20,
+"plain": false,
+"ink": false,
+"about": "armour and mask",
+"file": "samurai/samurai-dots-50.txt",
+"credit": "“Armor (Gusoku)”, late 18th-19th century (The Metropolitan Museum of Art, Gift of Bashford Dean, 1914, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Armor_(Gusoku)_MET_DP336907.jpg"
+},
+{
+"id": "samurai-dots-78",
+"subject": "samurai",
+"also": [
+"warrior",
+"shogun",
+"armor",
+"helmet",
+"ninja"
+],
+"tags": [
+"japan",
+"fight"
+],
+"style": "dots",
+"width": 78,
+"height": 32,
+"plain": false,
+"ink": false,
+"about": "armour and mask",
+"file": "samurai/samurai-dots-78.txt",
+"credit": "“Armor (Gusoku)”, late 18th-19th century (The Metropolitan Museum of Art, Gift of Bashford Dean, 1914, CC0 1.0)",
+"note": "https://commons.wikimedia.org/wiki/File:Armor_(Gusoku)_MET_DP336907.jpg"
+},
+{
+"id": "saturn-dots-29",
+"subject": "saturn",
+"also": [
+"planet",
+"rings"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 29,
+"height": 6,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "saturn/saturn-dots-29.txt",
+"credit": "NASA/JPL/Space Science Institute, “Saturn … Four Years On”, 2008 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA11141"
+},
+{
+"id": "saturn-dots-50",
+"subject": "saturn",
+"also": [
+"planet",
+"rings"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 50,
+"height": 10,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "saturn/saturn-dots-50.txt",
+"credit": "NASA/JPL/Space Science Institute, “Saturn … Four Years On”, 2008 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA11141"
+},
+{
+"id": "saturn-dots-78",
+"subject": "saturn",
+"also": [
+"planet",
+"rings"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "dots",
+"width": 78,
+"height": 16,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "saturn/saturn-dots-78.txt",
+"credit": "NASA/JPL/Space Science Institute, “Saturn … Four Years On”, 2008 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA11141"
+},
+{
+"id": "saturn-letters-76",
+"subject": "saturn",
+"also": [
+"planet",
+"rings"
+],
+"tags": [
+"space",
+"planet"
+],
+"style": "letters",
+"width": 76,
+"height": 16,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "saturn/saturn-letters-76.txt",
+"credit": "NASA/JPL/Space Science Institute, “Saturn … Four Years On”, 2008 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/PIA11141"
+},
+{
+"id": "shell-dots-48",
+"subject": "shell",
+"also": [
+"seashell",
+"conch"
+],
+"tags": [
+"sea",
+"bash"
+],
+"style": "dots",
+"width": 48,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "after Rembrandt",
+"file": "shell/shell-dots-48.txt",
+"credit": "Rembrandt van Rijn, “The Shell”, 1650 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/29253"
+},
+{
+"id": "shell-dots-76",
+"subject": "shell",
+"also": [
+"seashell",
+"conch"
+],
+"tags": [
+"sea",
+"bash"
+],
+"style": "dots",
+"width": 76,
+"height": 20,
+"plain": false,
+"ink": false,
+"about": "after Rembrandt",
+"file": "shell/shell-dots-76.txt",
+"credit": "Rembrandt van Rijn, “The Shell”, 1650 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/29253"
+},
+{
+"id": "ship-dots-30",
+"subject": "ship",
+"also": [
+"sailing ship",
+"boat",
+"tall ship"
+],
+"tags": [
+"sea",
+"docker",
+"deploy"
+],
+"style": "dots",
+"width": 30,
+"height": 7,
+"plain": false,
+"ink": false,
+"about": "three masts",
+"file": "ship/ship-dots-30.txt",
+"credit": "Antonio Jacobsen, “Antonio Jacobsen - Italian sailing ship Maria Teresa, 1901”, 1901 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Antonio_Jacobsen_-_Italian_sailing_ship_Maria_Teresa,_1901.jpg"
+},
+{
+"id": "ship-dots-49",
+"subject": "ship",
+"also": [
+"sailing ship",
+"boat",
+"tall ship"
+],
+"tags": [
+"sea",
+"docker",
+"deploy"
+],
+"style": "dots",
+"width": 49,
+"height": 12,
+"plain": false,
+"ink": false,
+"about": "three masts",
+"file": "ship/ship-dots-49.txt",
+"credit": "Antonio Jacobsen, “Antonio Jacobsen - Italian sailing ship Maria Teresa, 1901”, 1901 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Antonio_Jacobsen_-_Italian_sailing_ship_Maria_Teresa,_1901.jpg"
+},
+{
+"id": "ship-dots-79",
+"subject": "ship",
+"also": [
+"sailing ship",
+"boat",
+"tall ship"
+],
+"tags": [
+"sea",
+"docker",
+"deploy"
+],
+"style": "dots",
+"width": 79,
+"height": 19,
+"plain": false,
+"ink": false,
+"about": "three masts",
+"file": "ship/ship-dots-79.txt",
+"credit": "Antonio Jacobsen, “Antonio Jacobsen - Italian sailing ship Maria Teresa, 1901”, 1901 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Antonio_Jacobsen_-_Italian_sailing_ship_Maria_Teresa,_1901.jpg"
+},
+{
+"id": "ship-letters-78",
+"subject": "ship",
+"also": [
+"sailing ship",
+"boat",
+"tall ship"
+],
+"tags": [
+"sea",
+"docker",
+"deploy"
+],
+"style": "letters",
+"width": 78,
+"height": 19,
+"plain": true,
+"ink": false,
+"about": "three masts",
+"file": "ship/ship-letters-78.txt",
+"credit": "Antonio Jacobsen, “Antonio Jacobsen - Italian sailing ship Maria Teresa, 1901”, 1901 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Antonio_Jacobsen_-_Italian_sailing_ship_Maria_Teresa,_1901.jpg"
+},
+{
+"id": "space-shuttle-dots-47",
+"subject": "space shuttle",
+"also": [
+"spaceship",
+"shuttle"
+],
+"tags": [
+"space",
+"nasa",
+"launch"
+],
+"style": "dots",
+"width": 47,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "space-shuttle/space-shuttle-dots-47.txt",
+"credit": "“Space Shuttle Project”, 1988 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8898508"
+},
+{
+"id": "space-shuttle-dots-76",
+"subject": "space shuttle",
+"also": [
+"spaceship",
+"shuttle"
+],
+"tags": [
+"space",
+"nasa",
+"launch"
+],
+"style": "dots",
+"width": 76,
+"height": 30,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "space-shuttle/space-shuttle-dots-76.txt",
+"credit": "“Space Shuttle Project”, 1988 (NASA, Public domain (NASA))",
+"note": "https://images.nasa.gov/details/8898508"
+},
+{
+"id": "skull-dots-27",
+"subject": "skull",
+"also": [
+"death",
+"skull and bones"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 27,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "side view, after a painting",
+"file": "skull/skull-dots-27.txt",
+"credit": "“A skull. Oil painting” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jjkkh2d3/images?id=fp5h4hfa"
+},
+{
+"id": "skull-dots-47",
+"subject": "skull",
+"also": [
+"death",
+"skull and bones"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 47,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "side view, after a painting",
+"file": "skull/skull-dots-47.txt",
+"credit": "“A skull. Oil painting” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jjkkh2d3/images?id=fp5h4hfa"
+},
+{
+"id": "skull-dots-77",
+"subject": "skull",
+"also": [
+"death",
+"skull and bones"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 77,
+"height": 27,
+"plain": false,
+"ink": false,
+"about": "side view, after a painting",
+"file": "skull/skull-dots-77.txt",
+"credit": "“A skull. Oil painting” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jjkkh2d3/images?id=fp5h4hfa"
+},
+{
+"id": "skull-letters-75",
+"subject": "skull",
+"also": [
+"death",
+"skull and bones"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "letters",
+"width": 75,
+"height": 27,
+"plain": true,
+"ink": false,
+"about": "side view, after a painting",
+"file": "skull/skull-letters-75.txt",
+"credit": "“A skull. Oil painting” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/jjkkh2d3/images?id=fp5h4hfa"
+},
+{
+"id": "skull-2-dots-30",
+"subject": "skull",
+"also": [
+"death"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 30,
+"height": 12,
+"plain": false,
+"ink": false,
+"about": "side view, large",
+"file": "skull/skull-2-dots-30.txt",
+"credit": "attributed to Hercules Segers, “Skull on a Ledge attributed to Hercules Segers, 1620-30”, between 1620 and 1630 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Skull_on_a_Ledge_attributed_to_Hercules_Segers,_1620-30.JPG"
+},
+{
+"id": "skull-2-dots-49",
+"subject": "skull",
+"also": [
+"death"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 49,
+"height": 20,
+"plain": false,
+"ink": false,
+"about": "side view, large",
+"file": "skull/skull-2-dots-49.txt",
+"credit": "attributed to Hercules Segers, “Skull on a Ledge attributed to Hercules Segers, 1620-30”, between 1620 and 1630 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Skull_on_a_Ledge_attributed_to_Hercules_Segers,_1620-30.JPG"
+},
+{
+"id": "skull-2-dots-78",
+"subject": "skull",
+"also": [
+"death"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "dots",
+"width": 78,
+"height": 33,
+"plain": false,
+"ink": false,
+"about": "side view, large",
+"file": "skull/skull-2-dots-78.txt",
+"credit": "attributed to Hercules Segers, “Skull on a Ledge attributed to Hercules Segers, 1620-30”, between 1620 and 1630 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Skull_on_a_Ledge_attributed_to_Hercules_Segers,_1620-30.JPG"
+},
+{
+"id": "skull-2-letters-76",
+"subject": "skull",
+"also": [
+"death"
+],
+"tags": [
+"halloween",
+"bones",
+"pirate",
+"danger"
+],
+"style": "letters",
+"width": 76,
+"height": 33,
+"plain": true,
+"ink": false,
+"about": "side view, large",
+"file": "skull/skull-2-letters-76.txt",
+"credit": "attributed to Hercules Segers, “Skull on a Ledge attributed to Hercules Segers, 1620-30”, between 1620 and 1630 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Skull_on_a_Ledge_attributed_to_Hercules_Segers,_1620-30.JPG"
+},
+{
+"id": "snake-dots-30",
+"subject": "snake",
+"also": [
+"python",
+"serpent",
+"viper"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "snake/snake-dots-30.txt",
+"credit": "Heath., “A lachesis snake. Etching by Heath” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sh2ut8e4/images?id=fduv77yg"
+},
+{
+"id": "snake-dots-48",
+"subject": "snake",
+"also": [
+"python",
+"serpent",
+"viper"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 48,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "snake/snake-dots-48.txt",
+"credit": "Heath., “A lachesis snake. Etching by Heath” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sh2ut8e4/images?id=fduv77yg"
+},
+{
+"id": "snake-dots-79",
+"subject": "snake",
+"also": [
+"python",
+"serpent",
+"viper"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 79,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "snake/snake-dots-79.txt",
+"credit": "Heath., “A lachesis snake. Etching by Heath” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sh2ut8e4/images?id=fduv77yg"
+},
+{
+"id": "snake-letters-76",
+"subject": "snake",
+"also": [
+"python",
+"serpent",
+"viper"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "letters",
+"width": 76,
+"height": 21,
+"plain": true,
+"ink": false,
+"about": "",
+"file": "snake/snake-letters-76.txt",
+"credit": "Heath., “A lachesis snake. Etching by Heath” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/sh2ut8e4/images?id=fduv77yg"
+},
+{
+"id": "snake-2-dots-29",
+"subject": "snake",
+"also": [
+"serpent"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 29,
+"height": 10,
+"plain": false,
+"ink": true,
+"about": "knotted",
+"file": "snake/snake-2-dots-29.txt",
+"credit": "“Snake. Etching, 18--?” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b8kzhf2c/images?id=b3f277w2"
+},
+{
+"id": "snake-2-dots-49",
+"subject": "snake",
+"also": [
+"serpent"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 49,
+"height": 17,
+"plain": false,
+"ink": true,
+"about": "knotted",
+"file": "snake/snake-2-dots-49.txt",
+"credit": "“Snake. Etching, 18--?” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b8kzhf2c/images?id=b3f277w2"
+},
+{
+"id": "snake-2-dots-78",
+"subject": "snake",
+"also": [
+"serpent"
+],
+"tags": [
+"animal",
+"reptile",
+"python"
+],
+"style": "dots",
+"width": 78,
+"height": 27,
+"plain": false,
+"ink": true,
+"about": "knotted",
+"file": "snake/snake-2-dots-78.txt",
+"credit": "“Snake. Etching, 18--?” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/b8kzhf2c/images?id=b3f277w2"
+},
+{
+"id": "swan-dots-30",
+"subject": "swan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"grace"
+],
+"style": "dots",
+"width": 30,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "swan/swan-dots-30.txt",
+"credit": "Josiah Wood Whymper, “A swan on a lake. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/pd6xc99x/images?id=drmz62kj"
+},
+{
+"id": "swan-dots-48",
+"subject": "swan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"grace"
+],
+"style": "dots",
+"width": 48,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "swan/swan-dots-48.txt",
+"credit": "Josiah Wood Whymper, “A swan on a lake. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/pd6xc99x/images?id=drmz62kj"
+},
+{
+"id": "swan-dots-78",
+"subject": "swan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"grace"
+],
+"style": "dots",
+"width": 78,
+"height": 28,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "swan/swan-dots-78.txt",
+"credit": "Josiah Wood Whymper, “A swan on a lake. Coloured wood engraving by J. W. Whimper” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/pd6xc99x/images?id=drmz62kj"
+},
+{
+"id": "tiger-dots-29",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 29,
+"height": 10,
+"plain": false,
+"ink": false,
+"about": "prowling",
+"file": "tiger/tiger-dots-29.txt",
+"credit": "Maruyama Ōkyo, “Tiger Drinking Water”, 1782 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mizu-nomi_no_Tora_Zu%22.png"
+},
+{
+"id": "tiger-dots-48",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 48,
+"height": 16,
+"plain": false,
+"ink": false,
+"about": "prowling",
+"file": "tiger/tiger-dots-48.txt",
+"credit": "Maruyama Ōkyo, “Tiger Drinking Water”, 1782 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mizu-nomi_no_Tora_Zu%22.png"
+},
+{
+"id": "tiger-dots-78",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 78,
+"height": 26,
+"plain": false,
+"ink": false,
+"about": "prowling",
+"file": "tiger/tiger-dots-78.txt",
+"credit": "Maruyama Ōkyo, “Tiger Drinking Water”, 1782 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Mizu-nomi_no_Tora_Zu%22.png"
+},
+{
+"id": "tiger-2-dots-29",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 29,
+"height": 7,
+"plain": false,
+"ink": false,
+"about": "lying",
+"file": "tiger/tiger-2-dots-29.txt",
+"credit": "Pierre Andrieu, “Tiger Resting”, c. 1845 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/884"
+},
+{
+"id": "tiger-2-dots-49",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 49,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "lying",
+"file": "tiger/tiger-2-dots-49.txt",
+"credit": "Pierre Andrieu, “Tiger Resting”, c. 1845 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/884"
+},
+{
+"id": "tiger-2-dots-78",
+"subject": "tiger",
+"also": [],
+"tags": [
+"animal",
+"strong",
+"cat"
+],
+"style": "dots",
+"width": 78,
+"height": 18,
+"plain": false,
+"ink": false,
+"about": "lying",
+"file": "tiger/tiger-2-dots-78.txt",
+"credit": "Pierre Andrieu, “Tiger Resting”, c. 1845 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/884"
+},
+{
+"id": "toucan-dots-23",
+"subject": "toucan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"tropical"
+],
+"style": "dots",
+"width": 23,
+"height": 15,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "toucan/toucan-dots-23.txt",
+"credit": "Allen & Ginter, “The Banded Aracari Toucan, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands”, 1889 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/406790"
+},
+{
+"id": "toucan-dots-36",
+"subject": "toucan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"tropical"
+],
+"style": "dots",
+"width": 36,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "toucan/toucan-dots-36.txt",
+"credit": "Allen & Ginter, “The Banded Aracari Toucan, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands”, 1889 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/406790"
+},
+{
+"id": "toucan-dots-59",
+"subject": "toucan",
+"also": [],
+"tags": [
+"animal",
+"bird",
+"tropical"
+],
+"style": "dots",
+"width": 59,
+"height": 38,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "toucan/toucan-dots-59.txt",
+"credit": "Allen & Ginter, “The Banded Aracari Toucan, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands”, 1889 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/406790"
+},
+{
+"id": "tulip-dots-20",
+"subject": "tulip",
+"also": [
+"flower"
+],
+"tags": [
+"plant",
+"spring",
+"garden"
+],
+"style": "dots",
+"width": 20,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tulip/tulip-dots-20.txt",
+"credit": "Pieter Holsteyn II, “Study of a Tulip (Perregoen Machieu)”, c. 1645 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2020.133"
+},
+{
+"id": "tulip-dots-33",
+"subject": "tulip",
+"also": [
+"flower"
+],
+"tags": [
+"plant",
+"spring",
+"garden"
+],
+"style": "dots",
+"width": 33,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tulip/tulip-dots-33.txt",
+"credit": "Pieter Holsteyn II, “Study of a Tulip (Perregoen Machieu)”, c. 1645 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2020.133"
+},
+{
+"id": "tulip-dots-55",
+"subject": "tulip",
+"also": [
+"flower"
+],
+"tags": [
+"plant",
+"spring",
+"garden"
+],
+"style": "dots",
+"width": 55,
+"height": 39,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tulip/tulip-dots-55.txt",
+"credit": "Pieter Holsteyn II, “Study of a Tulip (Perregoen Machieu)”, c. 1645 (Cleveland Museum of Art, CC0 1.0)",
+"note": "https://clevelandart.org/art/2020.133"
+},
+{
+"id": "turtle-dots-30",
+"subject": "turtle",
+"also": [
+"tortoise",
+"sea turtle"
+],
+"tags": [
+"animal",
+"sea",
+"slow"
+],
+"style": "dots",
+"width": 30,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "turtle/turtle-dots-30.txt",
+"credit": "“A loggerhead turtle. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/e3hedr6t/images?id=fnfggsbm"
+},
+{
+"id": "turtle-dots-50",
+"subject": "turtle",
+"also": [
+"tortoise",
+"sea turtle"
+],
+"tags": [
+"animal",
+"sea",
+"slow"
+],
+"style": "dots",
+"width": 50,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "turtle/turtle-dots-50.txt",
+"credit": "“A loggerhead turtle. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/e3hedr6t/images?id=fnfggsbm"
+},
+{
+"id": "turtle-dots-80",
+"subject": "turtle",
+"also": [
+"tortoise",
+"sea turtle"
+],
+"tags": [
+"animal",
+"sea",
+"slow"
+],
+"style": "dots",
+"width": 80,
+"height": 22,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "turtle/turtle-dots-80.txt",
+"credit": "“A loggerhead turtle. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/e3hedr6t/images?id=fnfggsbm"
+},
+{
+"id": "turtle-letters-78",
+"subject": "turtle",
+"also": [
+"tortoise",
+"sea turtle"
+],
+"tags": [
+"animal",
+"sea",
+"slow"
+],
+"style": "letters",
+"width": 78,
+"height": 22,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "turtle/turtle-letters-78.txt",
+"credit": "“A loggerhead turtle. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/e3hedr6t/images?id=fnfggsbm"
+},
+{
+"id": "whale-dots-30",
+"subject": "whale",
+"also": [
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 30,
+"height": 5,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "whale/whale-dots-30.txt",
+"credit": "Dixon, P., active 1824., “A common whale, a dolphin and a porpoise. Coloured engraving by P Dixon, ca 1824” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/adg22vre/images?id=u4qdg8fk"
+},
+{
+"id": "whale-dots-50",
+"subject": "whale",
+"also": [
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 50,
+"height": 9,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "whale/whale-dots-50.txt",
+"credit": "Dixon, P., active 1824., “A common whale, a dolphin and a porpoise. Coloured engraving by P Dixon, ca 1824” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/adg22vre/images?id=u4qdg8fk"
+},
+{
+"id": "whale-dots-79",
+"subject": "whale",
+"also": [
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 79,
+"height": 14,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "whale/whale-dots-79.txt",
+"credit": "Dixon, P., active 1824., “A common whale, a dolphin and a porpoise. Coloured engraving by P Dixon, ca 1824” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/adg22vre/images?id=u4qdg8fk"
+},
+{
+"id": "whale-letters-77",
+"subject": "whale",
+"also": [
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "letters",
+"width": 77,
+"height": 14,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "whale/whale-letters-77.txt",
+"credit": "Dixon, P., active 1824., “A common whale, a dolphin and a porpoise. Coloured engraving by P Dixon, ca 1824” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/adg22vre/images?id=u4qdg8fk"
+},
+{
+"id": "wolf-dots-28",
+"subject": "wolf",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"night"
+],
+"style": "dots",
+"width": 28,
+"height": 11,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "wolf/wolf-dots-28.txt",
+"credit": "after Paulus Potter, “A wolf on the prowl. Etching, 1659” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/htkbg3ec/images?id=aqkntwhw"
+},
+{
+"id": "wolf-dots-48",
+"subject": "wolf",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"night"
+],
+"style": "dots",
+"width": 48,
+"height": 19,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "wolf/wolf-dots-48.txt",
+"credit": "after Paulus Potter, “A wolf on the prowl. Etching, 1659” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/htkbg3ec/images?id=aqkntwhw"
+},
+{
+"id": "wolf-dots-76",
+"subject": "wolf",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"night"
+],
+"style": "dots",
+"width": 76,
+"height": 29,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "wolf/wolf-dots-76.txt",
+"credit": "after Paulus Potter, “A wolf on the prowl. Etching, 1659” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/htkbg3ec/images?id=aqkntwhw"
+},
+{
+"id": "wolf-letters-74",
+"subject": "wolf",
+"also": [],
+"tags": [
+"animal",
+"forest",
+"night"
+],
+"style": "letters",
+"width": 74,
+"height": 29,
+"plain": true,
+"ink": true,
+"about": "ink: right on white too",
+"file": "wolf/wolf-letters-74.txt",
+"credit": "after Paulus Potter, “A wolf on the prowl. Etching, 1659” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/htkbg3ec/images?id=aqkntwhw"
+},
+{
+"id": "squirrel-dots-50",
+"subject": "squirrel",
+"also": [],
+"tags": [
+"animal",
+"forest"
+],
+"style": "dots",
+"width": 50,
+"height": 17,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "squirrel/squirrel-dots-50.txt",
+"credit": "Allen & Ginter, “Grey Squirrel, from the Quadrupeds series (N21) for Allen & Ginter Cigarettes”, 1890 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/409137"
+},
+{
+"id": "squirrel-dots-79",
+"subject": "squirrel",
+"also": [],
+"tags": [
+"animal",
+"forest"
+],
+"style": "dots",
+"width": 79,
+"height": 28,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "squirrel/squirrel-dots-79.txt",
+"credit": "Allen & Ginter, “Grey Squirrel, from the Quadrupeds series (N21) for Allen & Ginter Cigarettes”, 1890 (The Met, CC0 1.0)",
+"note": "https://www.metmuseum.org/art/collection/search/409137"
+},
+{
+"id": "sphinx-dots-28",
+"subject": "sphinx",
+"also": [
+"egypt"
+],
+"tags": [
+"myth",
+"history",
+"desert"
+],
+"style": "dots",
+"width": 28,
+"height": 14,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "sphinx/sphinx-dots-28.txt",
+"credit": "Stanier, Henry, approximately 1830?-approximately 1894., “The Great Sphinx. Watercolour by H. Stanier” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vkqd9cmz/images?id=npdhrr23"
+},
+{
+"id": "sphinx-dots-47",
+"subject": "sphinx",
+"also": [
+"egypt"
+],
+"tags": [
+"myth",
+"history",
+"desert"
+],
+"style": "dots",
+"width": 47,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "sphinx/sphinx-dots-47.txt",
+"credit": "Stanier, Henry, approximately 1830?-approximately 1894., “The Great Sphinx. Watercolour by H. Stanier” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vkqd9cmz/images?id=npdhrr23"
+},
+{
+"id": "sphinx-dots-75",
+"subject": "sphinx",
+"also": [
+"egypt"
+],
+"tags": [
+"myth",
+"history",
+"desert"
+],
+"style": "dots",
+"width": 75,
+"height": 35,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "sphinx/sphinx-dots-75.txt",
+"credit": "Stanier, Henry, approximately 1830?-approximately 1894., “The Great Sphinx. Watercolour by H. Stanier” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vkqd9cmz/images?id=npdhrr23"
+},
+{
+"id": "anteater-dots-30",
+"subject": "anteater",
+"also": [],
+"tags": [
+"animal",
+"ants"
+],
+"style": "dots",
+"width": 30,
+"height": 5,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "anteater/anteater-dots-30.txt",
+"credit": "“A great ant-eater. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qe27p9ku/images?id=sk3ffs5j"
+},
+{
+"id": "anteater-dots-48",
+"subject": "anteater",
+"also": [],
+"tags": [
+"animal",
+"ants"
+],
+"style": "dots",
+"width": 48,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "anteater/anteater-dots-48.txt",
+"credit": "“A great ant-eater. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qe27p9ku/images?id=sk3ffs5j"
+},
+{
+"id": "anteater-dots-78",
+"subject": "anteater",
+"also": [],
+"tags": [
+"animal",
+"ants"
+],
+"style": "dots",
+"width": 78,
+"height": 13,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "anteater/anteater-dots-78.txt",
+"credit": "“A great ant-eater. Etching” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qe27p9ku/images?id=sk3ffs5j"
+},
+{
+"id": "deer-dots-28",
+"subject": "deer",
+"also": [
+"stag",
+"buck",
+"elk",
+"reindeer"
+],
+"tags": [
+"animal",
+"forest",
+"antlers"
+],
+"style": "dots",
+"width": 28,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "after Landseer",
+"file": "deer/deer-dots-28.txt",
+"credit": "Edwin Landseer, “The Monarch of the Glen”, c. 1849–1851 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:The_Monarch_of_the_Glen,_Edwin_Landseer,_1851.png"
+},
+{
+"id": "deer-dots-45",
+"subject": "deer",
+"also": [
+"stag",
+"buck",
+"elk",
+"reindeer"
+],
+"tags": [
+"animal",
+"forest",
+"antlers"
+],
+"style": "dots",
+"width": 45,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "after Landseer",
+"file": "deer/deer-dots-45.txt",
+"credit": "Edwin Landseer, “The Monarch of the Glen”, c. 1849–1851 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:The_Monarch_of_the_Glen,_Edwin_Landseer,_1851.png"
+},
+{
+"id": "deer-dots-73",
+"subject": "deer",
+"also": [
+"stag",
+"buck",
+"elk",
+"reindeer"
+],
+"tags": [
+"animal",
+"forest",
+"antlers"
+],
+"style": "dots",
+"width": 73,
+"height": 40,
+"plain": false,
+"ink": false,
+"about": "after Landseer",
+"file": "deer/deer-dots-73.txt",
+"credit": "Edwin Landseer, “The Monarch of the Glen”, c. 1849–1851 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:The_Monarch_of_the_Glen,_Edwin_Landseer,_1851.png"
+},
+{
+"id": "deer-letters-76",
+"subject": "deer",
+"also": [
+"stag",
+"buck",
+"elk",
+"reindeer"
+],
+"tags": [
+"animal",
+"forest",
+"antlers"
+],
+"style": "letters",
+"width": 76,
+"height": 42,
+"plain": true,
+"ink": false,
+"about": "after Landseer",
+"file": "deer/deer-letters-76.txt",
+"credit": "Edwin Landseer, “The Monarch of the Glen”, c. 1849–1851 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:The_Monarch_of_the_Glen,_Edwin_Landseer,_1851.png"
+},
+{
+"id": "narwhal-dots-30",
+"subject": "narwhal",
+"also": [
+"unicorn of the sea"
+],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 30,
+"height": 4,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "narwhal/narwhal-dots-30.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "narwhal-dots-49",
+"subject": "narwhal",
+"also": [
+"unicorn of the sea"
+],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 49,
+"height": 7,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "narwhal/narwhal-dots-49.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "narwhal-dots-79",
+"subject": "narwhal",
+"also": [
+"unicorn of the sea"
+],
+"tags": [
+"animal",
+"sea"
+],
+"style": "dots",
+"width": 79,
+"height": 11,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "narwhal/narwhal-dots-79.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "skeleton-dots-25",
+"subject": "skeleton",
+"also": [
+"bones",
+"death",
+"skull"
+],
+"tags": [
+"halloween",
+"bones",
+"smoking"
+],
+"style": "dots",
+"width": 25,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "with a cigarette, after Van Gogh",
+"file": "skeleton/skeleton-dots-25.txt",
+"credit": "Vincent van Gogh, “Head of a Skeleton with a Burning Cigarette”, 1886 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg"
+},
+{
+"id": "skeleton-dots-41",
+"subject": "skeleton",
+"also": [
+"bones",
+"death",
+"skull"
+],
+"tags": [
+"halloween",
+"bones",
+"smoking"
+],
+"style": "dots",
+"width": 41,
+"height": 24,
+"plain": false,
+"ink": false,
+"about": "with a cigarette, after Van Gogh",
+"file": "skeleton/skeleton-dots-41.txt",
+"credit": "Vincent van Gogh, “Head of a Skeleton with a Burning Cigarette”, 1886 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg"
+},
+{
+"id": "skeleton-dots-67",
+"subject": "skeleton",
+"also": [
+"bones",
+"death",
+"skull"
+],
+"tags": [
+"halloween",
+"bones",
+"smoking"
+],
+"style": "dots",
+"width": 67,
+"height": 40,
+"plain": false,
+"ink": false,
+"about": "with a cigarette, after Van Gogh",
+"file": "skeleton/skeleton-dots-67.txt",
+"credit": "Vincent van Gogh, “Head of a Skeleton with a Burning Cigarette”, 1886 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg"
+},
+{
+"id": "train-dots-28",
+"subject": "train",
+"also": [
+"locomotive",
+"steam engine"
+],
+"tags": [
+"vehicle",
+"rail",
+"pipeline"
+],
+"style": "dots",
+"width": 28,
+"height": 8,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "train/train-dots-28.txt",
+"credit": "“Locomotive No. 52”, 1841 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Locomotive_No._52.jpg"
+},
+{
+"id": "train-dots-46",
+"subject": "train",
+"also": [
+"locomotive",
+"steam engine"
+],
+"tags": [
+"vehicle",
+"rail",
+"pipeline"
+],
+"style": "dots",
+"width": 46,
+"height": 17,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "train/train-dots-46.txt",
+"credit": "“Locomotive No. 52”, 1841 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Locomotive_No._52.jpg"
+},
+{
+"id": "train-dots-74",
+"subject": "train",
+"also": [
+"locomotive",
+"steam engine"
+],
+"tags": [
+"vehicle",
+"rail",
+"pipeline"
+],
+"style": "dots",
+"width": 74,
+"height": 27,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "train/train-dots-74.txt",
+"credit": "“Locomotive No. 52”, 1841 (Wikimedia Commons, Public domain)",
+"note": "https://commons.wikimedia.org/wiki/File:Locomotive_No._52.jpg"
+},
+{
+"id": "tree-dots-28",
+"subject": "tree",
+"also": [
+"oak",
+"pine",
+"bonsai"
+],
+"tags": [
+"plant",
+"nature",
+"forest"
+],
+"style": "dots",
+"width": 28,
+"height": 11,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tree/tree-dots-28.txt",
+"credit": "Unknown artist, “Oak Tree”, n.d. (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/84842"
+},
+{
+"id": "tree-dots-48",
+"subject": "tree",
+"also": [
+"oak",
+"pine",
+"bonsai"
+],
+"tags": [
+"plant",
+"nature",
+"forest"
+],
+"style": "dots",
+"width": 48,
+"height": 19,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tree/tree-dots-48.txt",
+"credit": "Unknown artist, “Oak Tree”, n.d. (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/84842"
+},
+{
+"id": "tree-dots-77",
+"subject": "tree",
+"also": [
+"oak",
+"pine",
+"bonsai"
+],
+"tags": [
+"plant",
+"nature",
+"forest"
+],
+"style": "dots",
+"width": 77,
+"height": 28,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "tree/tree-dots-77.txt",
+"credit": "Unknown artist, “Oak Tree”, n.d. (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/84842"
+},
+{
+"id": "unicorn-dots-30",
+"subject": "unicorn",
+"also": [],
+"tags": [
+"myth",
+"fantasy",
+"horse",
+"startup"
+],
+"style": "dots",
+"width": 30,
+"height": 10,
+"plain": false,
+"ink": true,
+"about": "old woodcut",
+"file": "unicorn/unicorn-dots-30.txt",
+"credit": "Conrad Gessner, “A unicorn. Woodcut after C. Gessner” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8ehfqpd/images?id=jw6unur5"
+},
+{
+"id": "unicorn-dots-49",
+"subject": "unicorn",
+"also": [],
+"tags": [
+"myth",
+"fantasy",
+"horse",
+"startup"
+],
+"style": "dots",
+"width": 49,
+"height": 16,
+"plain": false,
+"ink": true,
+"about": "old woodcut",
+"file": "unicorn/unicorn-dots-49.txt",
+"credit": "Conrad Gessner, “A unicorn. Woodcut after C. Gessner” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8ehfqpd/images?id=jw6unur5"
+},
+{
+"id": "unicorn-dots-79",
+"subject": "unicorn",
+"also": [],
+"tags": [
+"myth",
+"fantasy",
+"horse",
+"startup"
+],
+"style": "dots",
+"width": 79,
+"height": 26,
+"plain": false,
+"ink": true,
+"about": "old woodcut",
+"file": "unicorn/unicorn-dots-79.txt",
+"credit": "Conrad Gessner, “A unicorn. Woodcut after C. Gessner” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8ehfqpd/images?id=jw6unur5"
+},
+{
+"id": "unicorn-letters-77",
+"subject": "unicorn",
+"also": [],
+"tags": [
+"myth",
+"fantasy",
+"horse",
+"startup"
+],
+"style": "letters",
+"width": 77,
+"height": 26,
+"plain": true,
+"ink": true,
+"about": "old woodcut",
+"file": "unicorn/unicorn-letters-77.txt",
+"credit": "Conrad Gessner, “A unicorn. Woodcut after C. Gessner” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/s8ehfqpd/images?id=jw6unur5"
+},
+{
+"id": "buddha-2-dots-29",
+"subject": "buddha",
+"also": [
+"budai",
+"laughing buddha"
+],
+"tags": [
+"calm",
+"peace",
+"statue",
+"luck"
+],
+"style": "dots",
+"width": 29,
+"height": 13,
+"plain": false,
+"ink": false,
+"about": "laughing, seated",
+"file": "buddha/buddha-2-dots-29.txt",
+"credit": "Honoré-Victorin Daumier, “Porcelain figure from China (taken from the private collection of Mr. Charles Philipon), plate 416”, 1834 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/122403"
+},
+{
+"id": "buddha-2-dots-49",
+"subject": "buddha",
+"also": [
+"budai",
+"laughing buddha"
+],
+"tags": [
+"calm",
+"peace",
+"statue",
+"luck"
+],
+"style": "dots",
+"width": 49,
+"height": 21,
+"plain": false,
+"ink": false,
+"about": "laughing, seated",
+"file": "buddha/buddha-2-dots-49.txt",
+"credit": "Honoré-Victorin Daumier, “Porcelain figure from China (taken from the private collection of Mr. Charles Philipon), plate 416”, 1834 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/122403"
+},
+{
+"id": "buddha-2-dots-79",
+"subject": "buddha",
+"also": [
+"budai",
+"laughing buddha"
+],
+"tags": [
+"calm",
+"peace",
+"statue",
+"luck"
+],
+"style": "dots",
+"width": 79,
+"height": 36,
+"plain": false,
+"ink": false,
+"about": "laughing, seated",
+"file": "buddha/buddha-2-dots-79.txt",
+"credit": "Honoré-Victorin Daumier, “Porcelain figure from China (taken from the private collection of Mr. Charles Philipon), plate 416”, 1834 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/122403"
+},
+{
+"id": "cheetah-dots-30",
+"subject": "cheetah",
+"also": [
+"leopard"
+],
+"tags": [
+"animal",
+"fast",
+"cat"
+],
+"style": "dots",
+"width": 30,
+"height": 7,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cheetah/cheetah-dots-30.txt",
+"credit": "Smith, H., active 1858., “Zoological Society of London: Two cheetahs. Coloured etching by Symns after H. Smith” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qq4m968p/images?id=j5rhh8tx"
+},
+{
+"id": "cheetah-dots-49",
+"subject": "cheetah",
+"also": [
+"leopard"
+],
+"tags": [
+"animal",
+"fast",
+"cat"
+],
+"style": "dots",
+"width": 49,
+"height": 12,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cheetah/cheetah-dots-49.txt",
+"credit": "Smith, H., active 1858., “Zoological Society of London: Two cheetahs. Coloured etching by Symns after H. Smith” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qq4m968p/images?id=j5rhh8tx"
+},
+{
+"id": "cheetah-dots-78",
+"subject": "cheetah",
+"also": [
+"leopard"
+],
+"tags": [
+"animal",
+"fast",
+"cat"
+],
+"style": "dots",
+"width": 78,
+"height": 19,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "cheetah/cheetah-dots-78.txt",
+"credit": "Smith, H., active 1858., “Zoological Society of London: Two cheetahs. Coloured etching by Symns after H. Smith” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/qq4m968p/images?id=j5rhh8tx"
+},
+{
+"id": "whale-2-dots-30",
+"subject": "whale",
+"also": [
+"sperm whale",
+"moby dick",
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 30,
+"height": 5,
+"plain": false,
+"ink": true,
+"about": "sperm whale",
+"file": "whale/whale-2-dots-30.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "whale-2-dots-49",
+"subject": "whale",
+"also": [
+"sperm whale",
+"moby dick",
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 49,
+"height": 8,
+"plain": false,
+"ink": true,
+"about": "sperm whale",
+"file": "whale/whale-2-dots-49.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "whale-2-dots-78",
+"subject": "whale",
+"also": [
+"sperm whale",
+"moby dick",
+"docker"
+],
+"tags": [
+"animal",
+"sea",
+"docker",
+"big"
+],
+"style": "dots",
+"width": 78,
+"height": 12,
+"plain": false,
+"ink": true,
+"about": "sperm whale",
+"file": "whale/whale-2-dots-78.txt",
+"credit": "“A narwhal and large sperm whale. Engraving” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/butfpab8/images?id=f9gn8n93"
+},
+{
+"id": "vase-dots-26",
+"subject": "vase",
+"also": [
+"amphora",
+"jar",
+"pot",
+"urn"
+],
+"tags": [
+"history",
+"greek",
+"container"
+],
+"style": "dots",
+"width": 26,
+"height": 15,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "vase/vase-dots-26.txt",
+"credit": "Pierre-François Hugues d'Hancarville, “A vase (neck-amphora) painted with a man riding on a galloping horse with a hound. Engraving, 17--” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vau6jjq4/images?id=u3u2pzuq"
+},
+{
+"id": "vase-dots-43",
+"subject": "vase",
+"also": [
+"amphora",
+"jar",
+"pot",
+"urn"
+],
+"tags": [
+"history",
+"greek",
+"container"
+],
+"style": "dots",
+"width": 43,
+"height": 25,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "vase/vase-dots-43.txt",
+"credit": "Pierre-François Hugues d'Hancarville, “A vase (neck-amphora) painted with a man riding on a galloping horse with a hound. Engraving, 17--” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vau6jjq4/images?id=u3u2pzuq"
+},
+{
+"id": "vase-dots-70",
+"subject": "vase",
+"also": [
+"amphora",
+"jar",
+"pot",
+"urn"
+],
+"tags": [
+"history",
+"greek",
+"container"
+],
+"style": "dots",
+"width": 70,
+"height": 40,
+"plain": false,
+"ink": false,
+"about": "",
+"file": "vase/vase-dots-70.txt",
+"credit": "Pierre-François Hugues d'Hancarville, “A vase (neck-amphora) painted with a man riding on a galloping horse with a hound. Engraving, 17--” (Wellcome Collection, Public domain)",
+"note": "https://wellcomecollection.org/works/vau6jjq4/images?id=u3u2pzuq"
+},
+{
+"id": "windmill-dots-38",
+"subject": "windmill",
+"also": [
+"mill"
+],
+"tags": [
+"building",
+"wind",
+"holland"
+],
+"style": "dots",
+"width": 38,
+"height": 25,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "windmill/windmill-dots-38.txt",
+"credit": "Donald Shaw MacLaughlan, “The Windmill”, 1902 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/207142"
+},
+{
+"id": "windmill-dots-62",
+"subject": "windmill",
+"also": [
+"mill"
+],
+"tags": [
+"building",
+"wind",
+"holland"
+],
+"style": "dots",
+"width": 62,
+"height": 40,
+"plain": false,
+"ink": true,
+"about": "ink: right on white too",
+"file": "windmill/windmill-dots-62.txt",
+"credit": "Donald Shaw MacLaughlan, “The Windmill”, 1902 (Art Institute of Chicago, CC0 1.0)",
+"note": "https://www.artic.edu/artworks/207142"
+}
+]
+}

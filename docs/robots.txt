@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dukotah.github.io/ascii-art-toolbox/sitemap.xml
